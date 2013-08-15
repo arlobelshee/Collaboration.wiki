@@ -1,0 +1,116 @@
+h2. Levels?
+
+# Individual focus
+# Discipline focus (discipline, component, tech - “people that are similar to me within the team”
+# Team cooperation
+# Team collaboration
+# Cooperate across near-org teams
+# Collaborate across near-org teams
+# Cooperate across experience (across departments, across org, …)
+# Collaborate across experience
+
+h2. Assessment
+
+# Fill in each box with evidence that your team acts in that state at least some of the time.
+# Now fill in the same table with evidence that your team sometimes does not act in that state.
+# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are learning any level for which you have evidence of both success and failure.
+
+|_. Degree |_. Within team |_. Near-org teams |_. Across org |
+| Individual | | | |
+| Conglomeration | | | |
+| Coordination | | | |
+| Cooperation | | | |
+| Collaboration | | | |
+
+Definition of levels:
+* *Individual:* Each person has an individual objective. Each person places his goals ahead of those of others.
+* *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
+* *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
+* *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
+* *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and all bring their talents to bear on multiple parts of the work.
+
+h2. Coordination within team
+
+h2. Leadership jobs that are handled by formal role assignments
+
+Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
+
+* Assignment of work - shared with collaboration
+* Task breakdown - shared with cooperation
+* Team process - shared with collaboration
+* Culture - shared with high collaboration
+* HR / reviews - remain manager’s responsibility
+* feedback - shared with cooperation
+* Addressing interpersonal issues - mostly shared with collaboration
+* Hold the product vision - shared with cooperation
+
+h2. Coordination within team
+
+h2. Cooperation within team 
+h3. Indicators 
+* Work products are broken into tasks as a team. Each task is assigned to a specific person, but each work product involves multiple people.
+* People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
+
+h3. Skills needed
+* Modes of communication
+* Feedback - give and receive
+* Trust - share your objectives and goals
+* Work out loud
+
+h3. Blockers
+* Team members do not know each other
+* Lack of working agreements
+* Fear of losing independence, privacy
+
+h3. Actions to take
+* Play together
+* Mob together
+* Chartering
+* Clarify roles and responsibilities
+
+h2. Collaboration within team
+
+h3. Indicators
+* “Strong opinions held lightly”
+* High metacognition within the team. Many team members are aware of the team dynamics and actively attempting to improve them.
+
+h3. Skills needed
+* See beyond roles and responsibilities
+
+h3. Blockers
+* Individual commitments
+* Multi-utilization (team members works on several projects)
+* Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space)
+* Insufficient access to grow or maintain trust
+
+h3. Actions to take
+* Empathy
+
+h2. Coordination with near-org teams
+h3. Indicators
+* Communication between teams through delegate
+* Work coordinated through deadlines, milestones, handovers
+
+h3. Blockers
+* Unclear team goals, no roadmap or knowledge of which systems to build
+
+h2. Cooperation with near-org teams
+h3. Indicators
+* Direct team-to-team communication between the people doing the specific work item 
+* Default to low-interruption communications (email instead of face to face)
+
+h3. Actions to take
+* Team mapping - related teams
+* Joint team building (getting to know team members on other teams)
+* Make other team goals explicit, visible
+
+h3. Blockers
+
+h2. Collaboration with near-org teams
+
+h3. Indicators
+* Default to high-bandwidth communications (face to face over email)
+
+h2. Cooperation across experience
+
+h2. Collaboration across experience
