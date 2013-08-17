@@ -15,15 +15,27 @@ In the second view, we internalize the last point into the model. We provide a s
 
 I think I lean toward the first view. However, it is more recent, so it did not drive the creation of anything else on this page. If we like it then we should refactor the model to match it.
 
-2. An attempt at refactoring
+h2. The potential new way
 
 Apply this as a delta to everything below.
 
-The model consists of 3 parts:
+The model consists of 3 scopes:
 
 # How you interact with people on your team.
 # How your team interacts with teams that it knows it needs to work with.
 # How your team works out loud such that it interacts well with teams that it does not even know exist. And how it uses this to discover teams it should work with and move them into type 2.
+
+h2. The current direction
+
+The model consists of 3 scopes:
+
+# How you interact with people on your team.
+# How your team interacts with teams near it in (physically, hiearchically, market, or in product space)
+# How your team interacts with teams far from it but in the same organization (to light up cross-organization scenarios).
+
+h2. Thoughts?
+
+Which way do you think is more useful?
 
 h1. The road to collaboration
 
