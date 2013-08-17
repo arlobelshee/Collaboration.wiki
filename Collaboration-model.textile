@@ -1,13 +1,10 @@
-h2. Levels?
+h1. The road to collaboration
 
-# Individual focus
-# Discipline focus (discipline, component, tech - “people that are similar to me within the team”
-# Team cooperation
-# Team collaboration
-# Cooperate across near-org teams
-# Collaborate across near-org teams
-# Cooperate across experience (across departments, across org, …)
-# Collaborate across experience
+Collaboration is one of those words, like team, that everyone wishes to apply to their company or set of co-workers. But it has a very specific meaning. Many "collaborative teams" are actually well-coordinated work groups. This may well be sufficient for their needs. But by muddying the terms and claiming themselves to be at the peak, they lose the ability to see what advances would be possible.
+
+We are creating this model to help people get a realistic assessment of where they are. Then they can see what is possible and what they could do to get there. The model is only useful if it helps individual teams take specific actions to improve the way they work.
+
+Our precision is not academic. It is for clarity.
 
 h2. Assessment
 
@@ -27,7 +24,7 @@ Definition of levels:
 * *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
 * *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
 * *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
-* *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and all bring their talents to bear on multiple parts of the work.
+* *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
 
 h2. Coordination within team
 
@@ -114,3 +111,18 @@ h3. Indicators
 h2. Cooperation across experience
 
 h2. Collaboration across experience
+
+h1. Notes & removed stuff
+
+These things have been removed from the main flow or are commentary. Might want them; want to keep them in mind. But they are not yet intended to be part of the final work.
+
+h2. Levels?
+
+# Individual focus
+# Discipline focus (discipline, component, tech - “people that are similar to me within the team”
+# Team cooperation
+# Team collaboration
+# Cooperate across near-org teams
+# Collaborate across near-org teams
+# Cooperate across experience (across departments, across org, …)
+# Collaborate across experience
