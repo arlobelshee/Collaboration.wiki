@@ -6,11 +6,19 @@ We are creating this model to help people get a realistic assessment of where th
 
 Our precision is not academic. It is for clarity.
 
+h2. How to use the model
+
+This is a maturity model. It is intended to be used in a ditributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it. It helps a team rate its ability to collaborate on each of 3 separate scopes: within the team, with nearby teams, and with distant teams.
+
+Interactions with each scope fall in a spectrum from individualistic to collaborative. While there is benefit for a team to internally climb all the way to the top of this spectrum, it is often not optimal to require full collaboration between teams. Teams should use this model to decide what level of interaction is desired at each scope, and then to take action to attain that level.
+
+Although we suggest 3 scopes as a starting point, a given team might eventually refine these to specific scopes that make sense in their context. Make the model your own. The main utility in the model is the understanding of the levels and the things that contribute to / detract from a certain way of working. Everything else can be adapted to your situation.
+
 h2. Assessment
 
 # Fill in each box with evidence that your team acts in that state at least some of the time.
 # Now fill in the same table with evidence that your team sometimes does not act in that state.
-# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are learning any level for which you have evidence of both success and failure.
+# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
 
 |_. Degree |_. Within team |_. Near-org teams |_. Across org |
 | Individual | | | |
@@ -25,6 +33,49 @@ Definition of levels:
 * *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
 * *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
 * *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
+
+h2. Setting goals
+
+The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
+
+Higher levels have higher costs. The more people who are involved in each grouping, the higher the cost for each level. With large groups, often collaboration is not necessary. Simply aligning goals and then coordinating may be sufficient&em;especially if each team is internally collaborative.
+
+For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost. This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
+
+With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
+
+h2. Taking actions
+
+Your actions will generally fall into one of two camps:
+
+# Decrease the level of collaboration required between teams to deliver customer value.
+# Help a team become fluent at a level of collaboration to which it is currently aspiring.
+
+You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
+
+In general, I recommend that a team sequence its improvements into a set of phases:
+
+# Get your own nest in order
+# Make friends
+# Influence people
+
+h3. Getting your own nest in order
+
+In this step you increase the level of collaboration within your own team and you reduce the level of collaboration required with other teams. Note: you are not decreasing your level of collaboration with other teams. You are decreasing the level that will be needed in order to succeed.
+
+Your first step will probably be to create a cross-functional real team of 6-12 individuals. Everyone should know who is in the team and who is not. The team should have all roles that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
+
+Most of your efforts here will go into improving the level of collaboration in your own team. Get all the way up to the collaboration level. For any scope of up to 15-ish people, collaboration nearly always has a better return on investment than any lower level.
+
+h3. Make friends
+
+Here you are focusing on your adjacent teams. Get fluent at the levels that are necessary for your business. Most teams typically have a couple or a few other teams with which they need to cooperate or even collaborate. Find those. Make friends. Become fluent at your goal level.
+
+h3. Influence people
+
+Now that you've got a firm base in your own organization, start to optimize the whole company. Find opportunities to interact across the company for the benefit of your customers. Identify remote teams. Identify the level of interaction needed with each. Become fluent at that level.
+
+Here you will spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
 
 h2. Coordination within team
 
