@@ -37,6 +37,8 @@ h2. Thoughts?
 
 Which way do you think is more useful?
 
+A: I definitely think the new approach of within team, between teams that are aware they have a connection and with teams that you are not yet aware of connection is a good model - let's go with that one.
+
 <hr>
 
 h1. The road to collaboration
@@ -49,7 +51,7 @@ Our precision is not academic. It is for clarity.
 
 h2. How to use the model
 
-This is a maturity model. It is intended to be used in a ditributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it. It helps a team rate its ability to collaborate on each of 3 separate scopes: within the team, with nearby teams, and with distant teams.
+This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it. It helps a team rate its ability to collaborate on each of 3 separate scopes: within the team, with nearby teams, and with distant teams.
 
 Interactions with each scope fall in a spectrum from individualistic to collaborative. While there is benefit for a team to internally climb all the way to the top of this spectrum, it is often not optimal to require full collaboration between teams. Teams should use this model to decide what level of interaction is desired at each scope, and then to take action to attain that level.
 
@@ -85,6 +87,17 @@ For example, if you can align each small team to an end-user value stream, then 
 
 With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
 
+<hr>
+Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
+
+This is why it is generally easier to get collaboration in a small team, and why a larger team of 10+ people will rarely have collaboration between the whole team, but instead tends to form collaborative sub-teams.
+
+The same is true for collaboration between teams. Collaboration between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the need of collaboration between these teams.
+
+You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
+
+<hr>
+
 h2. Taking actions
 
 Your actions will generally fall into one of two camps:
@@ -118,6 +131,16 @@ Now that you've got a firm base in your own organization, start to optimize the 
 
 Here you will spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
 
+h2. Different sorts of connections
+
+Product connection - both teams are building the same product, or parts of the same product family.
+- Remove connection - decouple products, so they can be separately built, released and sold
+
+Technical connection - both teams are using the same system/service/codebase/component/...
+- Remove connection - No code ownership, decouple architecture/systems, ...
+
+Knowledge connection - one team has knowledge or skills that the other team need
+- Remove connection - knowledge sharing, move person with skill
 
 h2. Leadership jobs that are handled by formal role assignments
 
@@ -133,6 +156,48 @@ Designated leaders start with all responsibilities that are not part of actually
 * Hold the product vision - shared with cooperation
 
 h1. Achieving the various levels by scope, old version
+
+h2. Patterns (dump of notes)
+
+Coordination
+
+Common patterns
+- Project managers
+- Communication through proxy
+- Planning through proxy
+- Defined areas of responsibility
+- Up-front planning needed
+- Milestones, deadlines
+
+
+Cooperation
+
+Common patterns
+- Defined roles
+- Focus on resource efficiency
+
+
+Exercises
+- Market of skills / team chartering
+- Understanding of everyone's goal
+- 
+
+
+Collaboration
+
+Common patterns
+- First team
+- Focus on team effectiveness
+- Low WIP limits possible - one priority for the team
+- 
+
+Exercises
+- Definition of team
+- Shared goal, vision
+- 
+
+
+
 
 h2. Conglomeration within team
 
