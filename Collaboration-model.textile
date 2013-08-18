@@ -37,6 +37,8 @@ h2. Thoughts?
 
 Which way do you think is more useful?
 
+<hr>
+
 h1. The road to collaboration
 
 Collaboration is one of those words, like team, that everyone wishes to apply to their company or set of co-workers. But it has a very specific meaning. Many "collaborative teams" are actually well-coordinated work groups. This may well be sufficient for their needs. But by muddying the terms and claiming themselves to be at the peak, they lose the ability to see what advances would be possible.
@@ -116,7 +118,6 @@ Now that you've got a firm base in your own organization, start to optimize the 
 
 Here you will spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
 
-h2. Coordination within team
 
 h2. Leadership jobs that are handled by formal role assignments
 
@@ -130,6 +131,10 @@ Designated leaders start with all responsibilities that are not part of actually
 * feedback - shared with cooperation
 * Addressing interpersonal issues - mostly shared with collaboration
 * Hold the product vision - shared with cooperation
+
+h1. Achieving the various levels by scope, old version
+
+h2. Conglomeration within team
 
 h2. Coordination within team
 
