@@ -1,53 +1,40 @@
-I am seeing two different ways to take this.
-
-# There are 3 different kinds of "being open to collaboration."
-# There are a set of scopes for each individual, and they have a level of collaboration with each scope.
-
-The common elements of each view:
-
-* The levels of collaboration.
-* There are different levels in different areas.
-* Collaboration between individuals to make up a team is fundamentally different that collaboration between teams to achieve a larger goal.
-
-In the first view, we stress the last of these 3 points & basically help people divide the problem in two: How do I make my team awesome, and how does my team work with other teams in a variety of ways to make my company awesome.
-
-In the second view, we internalize the last point into the model. We provide a similar set of levels for each scope, but we interpret them (and especially the ways to achieve them) differently by scope.
-
-I think I lean toward the first view. However, it is more recent, so it did not drive the creation of anything else on this page. If we like it then we should refactor the model to match it.
-
-h2. The potential new way
-
-Apply this as a delta to everything below.
-
-The model consists of 3 scopes:
-
-# How you interact with people on your team.
-# How your team interacts with teams that it knows it needs to work with.
-# How your team works out loud such that it interacts well with teams that it does not even know exist. And how it uses this to discover teams it should work with and move them into type 2.
-
-h2. The current direction
-
-The model consists of 3 scopes:
-
-# How you interact with people on your team.
-# How your team interacts with teams near it in (physically, hiearchically, market, or in product space)
-# How your team interacts with teams far from it but in the same organization (to light up cross-organization scenarios).
-
-h2. Thoughts?
-
-Which way do you think is more useful?
-
-A: I definitely think the new approach of within team, between teams that are aware they have a connection and with teams that you are not yet aware of connection is a good model - let's go with that one.
-
-<hr>
-
 h1. The road to collaboration
-
-Collaboration is one of those words, like team, that everyone wishes to apply to their company or set of co-workers. But it has a very specific meaning. Many "collaborative teams" are actually well-coordinated work groups. This may well be sufficient for their needs. But by muddying the terms and claiming themselves to be at the peak, they lose the ability to see what advances would be possible.
 
 We are creating this model to help people get a realistic assessment of where they are. Then they can see what is possible and what they could do to get there. The model is only useful if it helps individual teams take specific actions to improve the way they work.
 
-Our precision is not academic. It is for clarity.
+Our precision is not academic. It is for clarity. We find less-precise discussions of collaboration leave teams without a clear idea of what they want to achieve or their next step to get there. This model is designed to help you find that next step.
+
+Collaboration is one of those words, like team, that everyone wishes to apply to their company or set of co-workers. But it has a very specific meaning. Many "collaborative teams" are actually well-coordinated work groups. This may well be sufficient for their needs. But by muddying the terms and claiming themselves to be at the peak those teams lose the ability to see what advances would be possible.
+
+Collaboration is not a single state. There is a scale of levels of interaction. Each person finds themselves in multiple different contexts, and interactions will be at different levels in different contexts. This model is an attempt to help people understand the scopes in which they interact and the degree to which they collaborate in each scope.
+
+There are 3 different scopes for collaboration:
+
+# *In team:* Within my cross-functonal team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
+# *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
+# *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
+
+For the first two scopes, we use the same 5-level scale:
+
+# *Competition:* Each person has an individual objective. Each person places his goals ahead of those of others.
+# *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
+# *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
+# *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
+# *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
+
+Working out loud uses a different scale:
+
+# *Secrecy:* The work is intentionally performed in secret. No one else in the company should know about it. The team takes active effort to prevent information from leaking to the rest of the company.
+# *Obscurity:* The team makes no effort to share information except with existing partners. Communications media are chosen to make things work well for the team and its partners; no effort is made to find or onboard future partners.
+# *Upon request:* The team generally only pays attention to itself and its partners in communications. However, it does advertise its existence to the rest of the company and provide some way for others to ask for information. The team intentionally collects and maintains some communications (e.g. formal documentation) to provide when asked.
+# *Voluable:* The team performs its daily work using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients.
+# *Curated:* The team performs its daily work using communications media that are public and discoverable. In addition, it spends time curating this information. When important things happen, they are summarized and included in the communications channel. They use features of the channel, such as tags and pages, to make it easy for unknown recipients to quickly find the most relevant information&mdash;while still being able to see all the detailed discussions if they wish.
+
+----
+
+The below need to be refactored to take the above into account.
+
+----
 
 h2. How to use the model
 
