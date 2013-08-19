@@ -24,6 +24,8 @@ For the first two scopes, we use the same 5-level scale:
 
 Working out loud uses a different scale:
 
+bq. @arlobelshee: This is off the top of my head. It would be better to go grab info from the working out loud movement. If nothing else, that will help us be more specific and talk about things beyond just communications media / style.
+
 # *Secrecy:* The work is intentionally performed in secret. No one else in the company should know about it. The team takes active effort to prevent information from leaking to the rest of the company.
 # *Obscurity:* The team makes no effort to share information except with existing partners. Communications media are chosen to make things work well for the team and its partners; no effort is made to find or onboard future partners.
 # *Upon request:* The team generally only pays attention to itself and its partners in communications. However, it does advertise its existence to the rest of the company and provide some way for others to ask for information. The team intentionally collects and maintains some communications (e.g. formal documentation) to provide when asked.
