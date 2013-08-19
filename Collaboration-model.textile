@@ -32,51 +32,81 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 # *Voluable:* The team performs its daily work using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients.
 # *Curated:* The team performs its daily work using communications media that are public and discoverable. In addition, it spends time curating this information. When important things happen, they are summarized and included in the communications channel. They use features of the channel, such as tags and pages, to make it easy for unknown recipients to quickly find the most relevant information&mdash;while still being able to see all the detailed discussions if they wish.
 
+h2. How to use the model
+
+This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it.
+
+Each of the 3 scopes describe fundamentally different contexts for collaboration. As such, they are each improved differently. Detail sections, at the end, will desccribe each level in each of the contexts. They identify the skills you will need to learn, the ways you will start interacting, and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
+
+h2. Assessment
+
+# Print out one copy of the worksheet for each context. You will need:
+ * One copy of the Interaction Levels worksheet for your team.
+ * One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
+ * One copy of the Working Out Loud worksheet.
+# Identify the scope to which each applies.
+# Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
+# Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
+# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
+# Use the Improving your situation section, below, to identify your goal state and next step.
+
+----
+
+Context: ___________________________________
+
+|_. Degree |_. Supporting evidence |_. Counter-examples |
+| Competetive | | |
+| Conglomeration | | |
+| Coordination | | |
+| Cooperation | | |
+| Collaboration | | |
+
+End goal: ___________________________________
+Next target: ___________________________________
+
+----
+
+Working Out Loud
+
+|_. Degree |_. Supporting evidence |_. Counter-examples |
+| Secrecy | | |
+| Obscuity | | |
+| Upon Request | | |
+| Voluable | | |
+| Curated | | |
+
+End goal: ___________________________________
+Next target: ___________________________________
+
+----
+
+h2. Improving your situation
+
+* 3 sections, one per scope
+ * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
+ * Beween teams, pick a level. Improve by reducing the level needed in order to meet the objecctivve and by increasing the level actually present.
+ * Working out loud, pick a level. Goal is to be fluent at that level.
+
 ----
 
 The below need to be refactored to take the above into account.
 
 ----
 
-h2. How to use the model
-
-This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it. It helps a team rate its ability to collaborate on each of 3 separate scopes: within the team, with nearby teams, and with distant teams.
-
-Interactions with each scope fall in a spectrum from individualistic to collaborative. While there is benefit for a team to internally climb all the way to the top of this spectrum, it is often not optimal to require full collaboration between teams. Teams should use this model to decide what level of interaction is desired at each scope, and then to take action to attain that level.
-
-Although we suggest 3 scopes as a starting point, a given team might eventually refine these to specific scopes that make sense in their context. Make the model your own. The main utility in the model is the understanding of the levels and the things that contribute to / detract from a certain way of working. Everything else can be adapted to your situation.
-
-h2. Assessment
-
-# Fill in each box with evidence that your team acts in that state at least some of the time.
-# Now fill in the same table with evidence that your team sometimes does not act in that state.
-# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
-
-|_. Degree |_. Within team |_. Near-org teams |_. Across org |
-| Individual | | | |
-| Conglomeration | | | |
-| Coordination | | | |
-| Cooperation | | | |
-| Collaboration | | | |
-
-Definition of levels:
-* *Individual:* Each person has an individual objective. Each person places his goals ahead of those of others.
-* *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
-* *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
-* *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
-* *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
-
 h2. Setting goals
 
 The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
 
-Higher levels have higher costs. The more people who are involved in each grouping, the higher the cost for each level. With large groups, often collaboration is not necessary. Simply aligning goals and then coordinating may be sufficient&em;especially if each team is internally collaborative.
+Higher levels have higher costs. The more people who are involved in each grouping, the higher the cost for each level. With large groups, often collaboration is not necessary. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
 
-For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost. This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
+For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
+
+This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
 
 With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
 
-<hr>
+----
+
 Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
 
 This is why it is generally easier to get collaboration in a small team, and why a larger team of 10+ people will rarely have collaboration between the whole team, but instead tends to form collaborative sub-teams.
@@ -85,7 +115,7 @@ The same is true for collaboration between teams. Collaboration between two team
 
 You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
 
-<hr>
+----
 
 h2. Taking actions
 
