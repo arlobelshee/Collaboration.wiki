@@ -27,10 +27,10 @@ Working out loud uses a different scale:
 bq. @arlobelshee: This is off the top of my head. It would be better to go grab info from the working out loud movement. If nothing else, that will help us be more specific and talk about things beyond just communications media / style.
 
 # *Secrecy:* The work is intentionally performed in secret. No one else in the company should know about it. The team takes active effort to prevent information from leaking to the rest of the company.
-# *Obscurity:* The team makes no effort to share information except with existing partners. Communications media are chosen to make things work well for the team and its partners; no effort is made to find or onboard future partners.
-# *Upon request:* The team generally only pays attention to itself and its partners in communications. However, it does advertise its existence to the rest of the company and provide some way for others to ask for information. The team intentionally collects and maintains some communications (e.g. formal documentation) to provide when asked.
-# *Voluable:* The team performs its daily work using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients.
-# *Curated:* The team performs its daily work using communications media that are public and discoverable. In addition, it spends time curating this information. When important things happen, they are summarized and included in the communications channel. They use features of the channel, such as tags and pages, to make it easy for unknown recipients to quickly find the most relevant information&mdash;while still being able to see all the detailed discussions if they wish.
+# *Obscurity:* The team makes no effort to share information except with existing partners. Communications media are chosen to make things work well for the team and its partners; no effort is made to find or onboard future partners. Work product is stored in locked down locations; it would be difficult to share with people not on the team.
+# *Upon request:* The team generally only pays attention to itself and its partners in communications. However, it does advertise its existence to the rest of the company and provide some way for others to ask for information. The team intentionally collects and maintains some communications (e.g. formal documentation) to provide when asked. The team has and uses a collaboration system (SharePoint, Jive, company source contrl, etc) to store at least some of its work. The team can publish other work to that location upon request.
+# *Visible:* The team stores all of its work in discoverable locations. Wiithout their awareness, anyone in their company or community can look at any of their work products at any time. The team holds discussions using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients.
+# *Curated:* The team shares work products by default and performs its daily work using communications media that are public and discoverable. In addition, it spends time curating this information. When important things happen, they are summarized and included in the communications channel. They use features of the channel, such as tags and pages, to make it easy for unknown recipients to quickly find the most relevant information&mdash;while still being able to see all the detailed discussions if they wish.
 
 h2. How to use the model
 
@@ -72,7 +72,7 @@ Working Out Loud
 | Secrecy | | |
 | Obscuity | | |
 | Upon Request | | |
-| Voluable | | |
+| Visible | | |
 | Curated | | |
 
 End goal: ___________________________________
@@ -82,16 +82,12 @@ Next target: ___________________________________
 
 h2. Improving your situation
 
+bq. @arlobelshee This section is just notes. Needs to be filled out and/or blended with the sections that follow (which were written first).
+
 * 3 sections, one per scope
  * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
  * Beween teams, pick a level. Improve by reducing the level needed in order to meet the objecctivve and by increasing the level actually present.
  * Working out loud, pick a level. Goal is to be fluent at that level.
-
-----
-
-The below need to be refactored to take the above into account.
-
-----
 
 h2. Setting goals
 
@@ -109,11 +105,15 @@ With this in mind, think through the levels. What is the lowest level that would
 
 Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
 
-This is why it is generally easier to get collaboration in a small team, and why a larger team of 10+ people will rarely have collaboration between the whole team, but instead tends to form collaborative sub-teams.
+This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
 
-The same is true for collaboration between teams. Collaboration between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the need of collaboration between these teams.
+The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interation between these teams.
 
 You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
+
+bq. @arlobelshee As discussed in email, this last para is a place where we currently disagree. I hold that it is nearly always optimal to push to full collaboration within any given team, but that between teams is more nuanced. The first thing to try is to change some aspect of the system to enable success with lower levels of coss-team interaction. But I don't think it is always optimal to drive all the way down the scale.
+
+bq. We will resolve this point later.
 
 ----
 
@@ -136,19 +136,27 @@ h3. Getting your own nest in order
 
 In this step you increase the level of collaboration within your own team and you reduce the level of collaboration required with other teams. Note: you are not decreasing your level of collaboration with other teams. You are decreasing the level that will be needed in order to succeed.
 
-Your first step will probably be to create a cross-functional real team of 6-12 individuals. Everyone should know who is in the team and who is not. The team should have all roles that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
+Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all roles that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
 
-Most of your efforts here will go into improving the level of collaboration in your own team. Get all the way up to the collaboration level. For any scope of up to 15-ish people, collaboration nearly always has a better return on investment than any lower level.
+Most of your efforts here will go into improving the level of interaction in your own team. Get all the way up to the collaboration level. For any scope of up to 12-ish people, collaboration nearly always has a better return on investment than any lower level.
+
+This will require that you start to share work witin the team. As you set up systems and norms, consider how you waant to progress on working out loud. Use systems that will work well for your target level, even though you probably aren't working tht publically yet.
 
 h3. Make friends
 
 Here you are focusing on your adjacent teams. Get fluent at the levels that are necessary for your business. Most teams typically have a couple or a few other teams with which they need to cooperate or even collaborate. Find those. Make friends. Become fluent at your goal level.
 
+Also start building your social networks. Interact with other teams that are working out loud. Follow them. Like/+1 their stuff to give feedback. Forward interesting stuff to others within the same social network system (or via email to pull others into the high-visibility system). Start commenting on other teams' work products before they are finished.
+
 h3. Influence people
 
-Now that you've got a firm base in your own organization, start to optimize the whole company. Find opportunities to interact across the company for the benefit of your customers. Identify remote teams. Identify the level of interaction needed with each. Become fluent at that level.
+Now that you've got a firm base in your own organization, start to enable discoverability. March up the working out loud scale. Make it easy for those teams that are interested in your work&mdash;and should become partners&mdash;to find you. Now you won't have to spend so much effort seeking them out.
 
-Here you will spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
+You will also spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
+
+----
+
+bq. @arlobelshee The below need to be refactored to take the above into account.
 
 h2. Different sorts of connections
 
