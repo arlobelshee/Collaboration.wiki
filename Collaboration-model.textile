@@ -16,7 +16,7 @@ Collaboration is not a single state. There is a scale of levels of interaction. 
 
 There are 3 different scopes for collaboration:
 
-# *In team:* Within my cross-functonal team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
+# *In team:* Within my cross-functional team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
 # *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
 # *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
 
@@ -92,7 +92,7 @@ bq. @arlobelshee This section is just notes. Needs to be filled out and/or blend
 
 * 3 sections, one per scope
  * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
- * Beween teams, pick a level. Improve by reducing the level needed in order to meet the objecctivve and by increasing the level actually present.
+ * Between teams, pick a level. Improve by reducing the level needed in order to meet the objective and by increasing the level actually present.
  * Working out loud, pick a level. Goal is to be fluent at that level.
 
 h2. Setting goals
@@ -113,7 +113,7 @@ Collaboration requires strong connections between every part. Maintaining each c
 
 This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
 
-The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interation between these teams.
+The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interaction between these teams.
 
 You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
 
@@ -146,7 +146,7 @@ Your first step will probably be to create a cross-functional real team of 6-12 
 
 Most of your efforts here will go into improving the level of interaction in your own team. Get all the way up to the collaboration level. For any scope of up to 12-ish people, collaboration nearly always has a better return on investment than any lower level.
 
-This will require that you start to share work witin the team. As you set up systems and norms, consider how you waant to progress on working out loud. Use systems that will work well for your target level, even though you probably aren't working tht publically yet.
+This will require that you start to share work within the team. As you set up systems and norms, consider how you want to progress on working out loud. Use systems that will work well for your target level, even though you probably aren't working that publicly yet.
 
 h3. Make friends
 
