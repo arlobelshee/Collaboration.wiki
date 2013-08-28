@@ -47,9 +47,9 @@ Each of the 3 scopes describe fundamentally different contexts for collaboration
 h2. Assessment
 
 # Print out one copy of the worksheet for each context. You will need:
- * One copy of the Interaction Levels worksheet for your team.
- * One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
- * One copy of the Working Out Loud worksheet.
+#* One copy of the Interaction Levels worksheet for your team.
+#* One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
+#* One copy of the Working Out Loud worksheet.
 # Identify the scope to which each applies.
 # Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
 # Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
