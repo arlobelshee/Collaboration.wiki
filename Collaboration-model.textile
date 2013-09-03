@@ -115,6 +115,7 @@ bq. @aivarsson Parts of this text is copied from below, so duplicates should be 
 bq. @aivarsson There is a lot of material to add here on how to proceed to different interaction levels. Might be better to have in another section, or a separate article though?
 
 h3. Interaction within team
+
 It is almost always worth the investment to get a team to the highest level of interaction - collaboration. 
 
 A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
