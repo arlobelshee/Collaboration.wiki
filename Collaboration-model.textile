@@ -14,7 +14,7 @@ Collaboration is one of those words, like team, that everyone wishes to apply to
 
 Collaboration is not a single state. There is a scale of levels of interaction. Each person finds themselves in multiple different contexts, and interactions will be at different levels in different contexts. This model is an attempt to help people understand the scopes in which they interact and the degree to which they collaborate in each scope.
 
-There are 3 different scopes for collaboration:
+There are 3 different scopes for interaction:
 
 # *In team:* Within my cross-functional team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
 # *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
@@ -40,9 +40,9 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 
 h2. How to use the model
 
-This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to collaborate with the other teams that matter to it.
+This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to interact with the other teams that matter to it.
 
-Each of the 3 scopes describe fundamentally different contexts for collaboration. As such, they are each improved differently. Detail sections, at the end, will describe each level in each of the contexts. They identify the skills you will need to learn, the ways you will start interacting, and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
+Each of the 3 scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail sections, at the end, will describe each level in each of the contexts. They identify the skills you will need to learn, the ways you will start interacting, and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
 
 h2. Assessment
 
@@ -86,6 +86,21 @@ Next target: ___________________________________
 
 ----
 
+h2. Setting the right goal
+
+The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
+
+Higher levels of interaction have higher costs. The more people who are involved in each context, the higher the cost for each level. With large contexts, often collaboration is not necessary or not possible. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
+
+For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
+
+This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
+
+With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
+
+
+----
+
 h2. Improving your situation
 
 bq. @arlobelshee This section is just notes. Needs to be filled out and/or blended with the sections that follow (which were written first).
@@ -95,17 +110,22 @@ bq. @arlobelshee This section is just notes. Needs to be filled out and/or blend
  * Between teams, pick a level. Improve by reducing the level needed in order to meet the objective and by increasing the level actually present.
  * Working out loud, pick a level. Goal is to be fluent at that level.
 
-h2. Setting goals
+bq. @aivarsson Parts of this text is copied from below, so duplicates should be removed.
 
-The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
+bq. @aivarsson There is a lot of material to add here on how to proceed to different interaction levels. Might be better to have in another section, or a separate article though?
 
-Higher levels have higher costs. The more people who are involved in each grouping, the higher the cost for each level. With large groups, often collaboration is not necessary. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
+h3. Interaction within team
+It is almost always worth the investment to get a team to the highest level of interaction - collaboration. 
 
-For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
+A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
 
-This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
+Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
 
-With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
+An important part of collaborating as a team is sharing the same goal. Make sure that the team really shares and buys in to the same goal.
+
+h3. Interaction between teams
+
+h3. Working out loud
 
 ----
 
