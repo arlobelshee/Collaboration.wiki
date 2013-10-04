@@ -2,17 +2,15 @@ bq. @arlobelshee Block quotes like these are authors' notes & comments. Please s
 
 h1. Building a Collaborative Team
 
-This page focuses on a single team. We use the [core model](Collaboration-model.textile) to understand the interactions within the team and hw we might improve. This document describes each level within the team scope. For each level, we list example behaviors and indicators to help you understand where your team is at. We also list blockers that you will need to eliminate in order to reach a target level and activities that you can do to help tansition after the blockers are removed.
+This page focuses on a single team. We use the [core model](Collaboration-model.textile) to understand the interactions within the team and how we might improve. This document describes each level within the team scope. For each level, we list example behaviors and indicators to help you understand where your team is at. We also list blockers that you will need to eliminate in order to reach a target level and activities that you can do to help tansition after the blockers are removed.
 
 Within a single team, the cost / benefit nearly always favors progressing to the highest level: full collaboration. Therefore, the model acts as a maturity model at this scope. From here on, we will assume that you are trying to reach maturity level 5: full collaboration.
 
-Note: you don't need to progress through all of the stages. It is possible to bypass several in the middle. That said, blockers at any level will prevent attaining that level or any above it. Therefore you will have to eliminate all blockers at all levels if you want to attain full collaboration.
-
-The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
+Remember, the fastest way to get to any level is to act as if you were there. Do not try to incrementally go from one level to the next.
 
 h2. Getting Started
 
-One pair of practices work extremely well for establishing and maintaining a collaborativve culture:
+One pair of practices work extremely well for establishing and maintaining a collaborative culture:
 
  * Chartering
  * Retrospectives
@@ -41,61 +39,39 @@ Here are some questions a team might ask itself to find both supporting evidence
 
 bq. @arlobelshee TODO: fill in some example reflective questions here.
 
+h2. Setting the right goal
+
+It is almost always worth the investment to get a team to the highest level of interaction - collaboration. Use the model as a simple maturity model: you are at some level and want to be at level 5.
+
+A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
+
+Whatever your current level, aim directly for collaboration. It is typically faster and easier to directly target your final goal than to try to incrementally climb the ladder.
+
+h2. Improving your situation
+
+An important part of collaborating as a team is sharing the same goal. Make sure that the team really shares and buys in to the same goal.
+
+Next identify your current level. This will tell you what blockers you have in your current organization. If your organization did not have blockers preventing the next-higher level, you would already be performing at that level.
+
+
+
 
 
 ----
 
 bq. @arlobelshee This is where I am. Everything below this is a copy from the original model document.
 
-
-
-
-
-
-
-h2. Setting the right goal
-
-The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
-
-Higher levels of interaction have higher costs. The more people who are involved in each context, the higher the cost for each level. With large contexts, often collaboration is not necessary or not possible. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
-
-For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
-
-This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
-
-With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
-
-
 ----
 
-h2. Improving your situation
 
-bq. @arlobelshee This section is just notes. Needs to be filled out and/or blended with the sections that follow (which were written first).
 
-* 3 sections, one per scope
- * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
- * Between teams, pick a level. Improve by reducing the level needed in order to meet the objective and by increasing the level actually present.
- * Working out loud, pick a level. Goal is to be fluent at that level.
 
-bq. @aivarsson Parts of this text is copied from below, so duplicates should be removed.
 
-bq. @aivarsson There is a lot of material to add here on how to proceed to different interaction levels. Might be better to have in another section, or a separate article though?
 
-h3. Interaction within team
 
-It is almost always worth the investment to get a team to the highest level of interaction - collaboration. 
 
-A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
 
-Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
 
-An important part of collaborating as a team is sharing the same goal. Make sure that the team really shares and buys in to the same goal.
-
-h3. Interaction between teams
-
-h3. Working out loud
-
-----
 
 Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
 

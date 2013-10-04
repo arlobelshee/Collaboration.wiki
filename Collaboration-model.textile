@@ -96,50 +96,25 @@ For example, if you can align each small team to an end-user value stream, then 
 
 This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
 
-----
-
 h2. Improving your situation
 
-bq. @arlobelshee This section is just notes. Needs to be filled out and/or blended with the sections that follow (which were written first).
-
-* 3 sections, one per scope
- * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
- * Between teams, pick a level. Improve by reducing the level needed in order to meet the objective and by increasing the level actually present.
- * Working out loud, pick a level. Goal is to be fluent at that level.
-
-bq. @aivarsson Parts of this text is copied from below, so duplicates should be removed.
-
-bq. @aivarsson There is a lot of material to add here on how to proceed to different interaction levels. Might be better to have in another section, or a separate article though?
-
-h3. Interaction within team
-
-It is almost always worth the investment to get a team to the highest level of interaction - collaboration. 
-
-A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
-
-Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
-
-An important part of collaborating as a team is sharing the same goal. Make sure that the team really shares and buys in to the same goal.
-
-h3. Interaction between teams
-
-h3. Working out loud
-
-----
+This differs somewhat based on which interaction scope you are trying to improve. Each scop-specific document gives scope-specific details. However, there are also some commonalities between scopes.
 
 Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
 
 This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
 
-The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interaction between these teams.
+Therefore your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer.
 
-You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
+Think of it like a startup: if these 8ish people were the only employees, would they provide value that customers would buy?
 
-bq. @arlobelshee As discussed in email, this last para is a place where we currently disagree. I hold that it is nearly always optimal to push to full collaboration within any given team, but that between teams is more nuanced. The first thing to try is to change some aspect of the system to enable success with lower levels of coss-team interaction. But I don't think it is always optimal to drive all the way down the scale.
+You don't need to progress through all of the stages. It is possible to bypass several in the middle. That said, blockers at any level will prevent attaining that level or any above it. Therefore you will have to eliminate all blockers at all levels if you want to attain full collaboration.
 
-bq. We will resolve this point later.
+The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
+
 
 ----
+
 
 h2. Taking actions
 
