@@ -1,4 +1,8 @@
-You probably came for the [[collaboration model]]. It is a work in progress.
+You probably came for the [[collaboration model]]. It is a work in progress. In addition to the core model, there are 3 scope-specific description pages. Each describes one part of the model in more detail. These are:
+
+* [[collaboration in team]]
+* [[collaboration between teams]]
+* [[collaboration working out loud]]
 
 While working on the model, you might find use in the [[whiteboard photos]] from our initial discussion.
 
