@@ -40,9 +40,9 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 
 h2. How to use the model
 
-This is a maturity model. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself and its ability to interact with the other teams that matter to it.
+This model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction. Each team also applies it individually to improve its ability to work out loud.
 
-Each of the 3 scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail sections, at the end, will describe each level in each of the contexts. They identify the skills you will need to learn, the ways you will start interacting, and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
+Each of the 3 scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages decribe one context each. They identify new behaviors yyou will need to express, practices you can do to make the behaviors easier, skills you will need to learn and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the team / system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
 
 h2. Assessment
 
@@ -95,9 +95,6 @@ Higher levels of interaction have higher costs. The more people who are involved
 For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
 
 This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
-
-With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
-
 
 ----
 

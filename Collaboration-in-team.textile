@@ -1,0 +1,311 @@
+bq. @arlobelshee Block quotes like these are authors' notes & comments. Please sign them with your Github ID.
+
+h1. Building a Collaborative Team
+
+This page focuses on a single team. We use the [core model](Collaboration-model.textile) to understand the interactions within the team and hw we might improve. This document describes each level within the team scope. For each level, we list example behaviors and indicators to help you understand where your team is at. We also list blockers that you will need to eliminate in order to reach a target level and activities that you can do to help tansition after the blockers are removed.
+
+Within a single team, the cost / benefit nearly always favors progressing to the highest level: full collaboration. Therefore, the model acts as a maturity model at this scope. From here on, we will assume that you are trying to reach maturity level 5: full collaboration.
+
+Note: you don't need to progress through all of the stages. It is possible to bypass several in the middle. That said, blockers at any level will prevent attaining that level or any above it. Therefore you will have to eliminate all blockers at all levels if you want to attain full collaboration.
+
+The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
+
+h2. Getting Started
+
+One pair of practices work extremely well for establishing and maintaining a collaborativve culture:
+
+ * Chartering
+ * Retrospectives
+
+Chartering allows the team to clearly articulate its working agreements, simple rules, and values. The team defines how it wants to work, and everyone on the team agrees to work that way. This helps the team form extremely quickly and provides a way to articulate the current norms.
+
+Retrospectives allow the team to change or re-affirm those norms. Things that aren't working can be eliminated. Things that we think work but we aren't implementing right can be investigated. We can change our implementation. This that went well can be inestigated and we can create new norms to make those be a consistent, natural result of our way of working.
+
+Several other practices make it a lot easier to collaborate. If possible, you may want to consider:
+
+ * Sit together
+ * Single-piece flow
+ * Pairing, mobbing, swarming, or other ways to share and externalize work
+
+Sit together means in the same room. It also means that 100% of the people in the same audio bubble are working on the same thing. The test is simple: if everyone were to be cconstantly talking (at reasonable volume) about what they are doing, would that be noise or information?
+
+Single-piece flow means planning and executing work one work item at a time. There are usually not any phases: work is either done, not started, or is the one item we are working on. If there are phases, the single work item is in one of them at a time, and the whole team is executing on it at that time. We rarely (or never) have a case where part of the team is working on one thing in one phase while another part of the team is working on another thing in another phase.
+
+Pairing and its brethren give us several benefits. First, they make the doing of the work visible to everyone in the room. Everyone can hear the conversation. We can see when a pair is in trouble (it goes silent) and step up to help. We can overhear ideas and information to spot trouble early or spark new innovations. Second, they help us maintain team discipline. People are clearly either working (in a pair, talking about the work) or not working. It is OK to take breaks; now everyone can see when you want a break and honor it. And when the team agrees to work in a particular way, everyone has at least one buddy at a time to help break old habits.
+
+These three practices can be done individually. However, they reinforce each other. Each one is made both easier and more effective by doing the others.
+
+h2. Assessment
+
+Here are some questions a team might ask itself to find both supporting evidence and counter-examples during assessment. This is not a complete set; it is intended to start a conversation within a team, not to be a formal survey.
+
+bq. @arlobelshee TODO: fill in some example reflective questions here.
+
+
+
+----
+
+bq. @arlobelshee This is where I am. Everything below this is a copy from the original model document.
+
+
+
+
+
+
+
+h2. Setting the right goal
+
+The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
+
+Higher levels of interaction have higher costs. The more people who are involved in each context, the higher the cost for each level. With large contexts, often collaboration is not necessary or not possible. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
+
+For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
+
+This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
+
+With this in mind, think through the levels. What is the lowest level that would lead to great success for your team and your company? How could you organize the teams to decrease the levels required for cross-team interactions?
+
+
+----
+
+h2. Improving your situation
+
+bq. @arlobelshee This section is just notes. Needs to be filled out and/or blended with the sections that follow (which were written first).
+
+* 3 sections, one per scope
+ * Within team, go for collaboration. Simple maturity model. Goal is to raise fluent level.
+ * Between teams, pick a level. Improve by reducing the level needed in order to meet the objective and by increasing the level actually present.
+ * Working out loud, pick a level. Goal is to be fluent at that level.
+
+bq. @aivarsson Parts of this text is copied from below, so duplicates should be removed.
+
+bq. @aivarsson There is a lot of material to add here on how to proceed to different interaction levels. Might be better to have in another section, or a separate article though?
+
+h3. Interaction within team
+
+It is almost always worth the investment to get a team to the highest level of interaction - collaboration. 
+
+A collaborative team often works like an atomic unit - there is a strong uniting feeling for the whole team, and even though the members of the team might have different skills and expertise areas they work closely together with the same goals and priorities. 
+
+Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
+
+An important part of collaborating as a team is sharing the same goal. Make sure that the team really shares and buys in to the same goal.
+
+h3. Interaction between teams
+
+h3. Working out loud
+
+----
+
+Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
+
+This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
+
+The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interaction between these teams.
+
+You often get the biggest benefits from going to either extreme - either removing the need for a connection completely, or get to collaboration. This is true within a team as well as between teams.
+
+bq. @arlobelshee As discussed in email, this last para is a place where we currently disagree. I hold that it is nearly always optimal to push to full collaboration within any given team, but that between teams is more nuanced. The first thing to try is to change some aspect of the system to enable success with lower levels of coss-team interaction. But I don't think it is always optimal to drive all the way down the scale.
+
+bq. We will resolve this point later.
+
+----
+
+h2. Taking actions
+
+Your actions will generally fall into one of two camps:
+
+# Decrease the level of collaboration required between teams to deliver customer value.
+# Help a team become fluent at a level of collaboration to which it is currently aspiring.
+
+You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
+
+In general, I recommend that a team sequence its improvements into a set of phases:
+
+# Get your own nest in order
+# Make friends
+# Influence people
+
+h3. Getting your own nest in order
+
+In this step you increase the level of collaboration within your own team and you reduce the level of collaboration required with other teams. Note: you are not decreasing your level of collaboration with other teams. You are decreasing the level that will be needed in order to succeed.
+
+Your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all roles that are needed in order to deliver value to the customer. Think of it like a startup: if these 8ish people were the only employees, could they provide value that customers would buy?
+
+Most of your efforts here will go into improving the level of interaction in your own team. Get all the way up to the collaboration level. For any scope of up to 12-ish people, collaboration nearly always has a better return on investment than any lower level.
+
+This will require that you start to share work within the team. As you set up systems and norms, consider how you want to progress on working out loud. Use systems that will work well for your target level, even though you probably aren't working that publicly yet.
+
+h3. Make friends
+
+Here you are focusing on your adjacent teams. Get fluent at the levels that are necessary for your business. Most teams typically have a couple or a few other teams with which they need to cooperate or even collaborate. Find those. Make friends. Become fluent at your goal level.
+
+Also start building your social networks. Interact with other teams that are working out loud. Follow them. Like/+1 their stuff to give feedback. Forward interesting stuff to others within the same social network system (or via email to pull others into the high-visibility system). Start commenting on other teams' work products before they are finished.
+
+h3. Influence people
+
+Now that you've got a firm base in your own organization, start to enable discoverability. March up the working out loud scale. Make it easy for those teams that are interested in your work&mdash;and should become partners&mdash;to find you. Now you won't have to spend so much effort seeking them out.
+
+You will also spend a lot of your time developing the ability to indentify and quickly sync-up with important remote teams. You will learn how to identify & agree on the style of interaction you need with a particular team. You will learn to quickly get to that level with another team. And you will learn to gracefully exit relationships with other teams when they are no longer of value to your customers.
+
+----
+
+bq. @arlobelshee The below need to be refactored to take the above into account.
+
+h2. Different sorts of connections
+
+Product connection - both teams are building the same product, or parts of the same product family.
+- Remove connection - decouple products, so they can be separately built, released and sold
+
+Technical connection - both teams are using the same system/service/codebase/component/...
+- Remove connection - No code ownership, decouple architecture/systems, ...
+
+Knowledge connection - one team has knowledge or skills that the other team need
+- Remove connection - knowledge sharing, move person with skill
+
+h2. Leadership jobs that are handled by formal role assignments
+
+Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
+
+* Assignment of work - shared with collaboration
+* Task breakdown - shared with cooperation
+* Team process - shared with collaboration
+* Culture - shared with high collaboration
+* HR / reviews - remain manager’s responsibility
+* feedback - shared with cooperation
+* Addressing interpersonal issues - mostly shared with collaboration
+* Hold the product vision - shared with cooperation
+
+h1. Achieving the various levels by scope, old version
+
+h2. Patterns (dump of notes)
+
+Coordination
+
+Common patterns
+- Project managers
+- Communication through proxy
+- Planning through proxy
+- Defined areas of responsibility
+- Up-front planning needed
+- Milestones, deadlines
+
+
+Cooperation
+
+Common patterns
+- Defined roles
+- Focus on resource efficiency
+
+
+Exercises
+- Market of skills / team chartering
+- Understanding of everyone's goal
+- 
+
+
+Collaboration
+
+Common patterns
+- First team
+- Focus on team effectiveness
+- Low WIP limits possible - one priority for the team
+- 
+
+Exercises
+- Definition of team
+- Shared goal, vision
+- 
+
+
+
+
+h2. Conglomeration within team
+
+h2. Coordination within team
+
+h2. Cooperation within team 
+
+h3. Indicators 
+* Work products are broken into tasks as a team. Each task is assigned to a specific person, but each work product involves multiple people.
+* People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
+
+h3. Skills needed
+* Modes of communication
+* Feedback - give and receive
+* Trust - share your objectives and goals
+* Work out loud
+
+h3. Blockers
+* Team members do not know each other
+* Lack of working agreements
+* Fear of losing independence, privacy
+
+h3. Actions to take
+* Play together
+* Mob together
+* Chartering
+* Clarify roles and responsibilities
+
+h2. Collaboration within team
+
+h3. Indicators
+* “Strong opinions held lightly”
+* High metacognition within the team. Many team members are aware of the team dynamics and actively attempting to improve them.
+
+h3. Skills needed
+* See beyond roles and responsibilities
+
+h3. Blockers
+* Individual commitments
+* Multi-utilization (team members works on several projects)
+* Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space)
+* Insufficient access to grow or maintain trust
+
+h3. Actions to take
+* Empathy
+
+h2. Coordination with near-org teams
+
+h3. Indicators
+* Communication between teams through delegate
+* Work coordinated through deadlines, milestones, handovers
+
+h3. Blockers
+* Unclear team goals, no roadmap or knowledge of which systems to build
+
+h2. Cooperation with near-org teams
+h3. Indicators
+* Direct team-to-team communication between the people doing the specific work item 
+* Default to low-interruption communications (email instead of face to face)
+
+h3. Actions to take
+* Team mapping - related teams
+* Joint team building (getting to know team members on other teams)
+* Make other team goals explicit, visible
+
+h3. Blockers
+
+h2. Collaboration with near-org teams
+
+h3. Indicators
+* Default to high-bandwidth communications (face to face over email)
+
+h2. Cooperation across experience
+
+h2. Collaboration across experience
+
+h1. Notes & removed stuff
+
+These things have been removed from the main flow or are commentary. Might want them; want to keep them in mind. But they are not yet intended to be part of the final work.
+
+h2. Levels?
+
+# Individual focus
+# Discipline focus (discipline, component, tech - “people that are similar to me within the team”
+# Team cooperation
+# Team collaboration
+# Cooperate across near-org teams
+# Collaborate across near-org teams
+# Cooperate across experience (across departments, across org, …)
+# Collaborate across experience
