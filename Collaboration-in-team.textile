@@ -2,7 +2,7 @@ bq. @arlobelshee Block quotes like these are authors' notes & comments. Please s
 
 h1. Building a Collaborative Team
 
-This page focuses on a single team. We use the [core model](Collaboration-model.textile) to understand the interactions within the team and how we might improve. This document describes each level within the team scope. For each level, we list example behaviors and indicators to help you understand where your team is at. We also list blockers that you will need to eliminate in order to reach a target level and activities that you can do to help tansition after the blockers are removed.
+This page focuses on a single team. We use the [[core model|collaboration model]] to understand the interactions within the team and how we might improve. This document describes each level within the team scope. For each level, we list example behaviors and indicators to help you understand where your team is at. We also list blockers that you will need to eliminate in order to reach a target level and activities that you can do to help tansition after the blockers are removed.
 
 Within a single team, the cost / benefit nearly always favors progressing to the highest level: full collaboration. Therefore, the model acts as a maturity model at this scope. From here on, we will assume that you are trying to reach maturity level 5: full collaboration.
 
