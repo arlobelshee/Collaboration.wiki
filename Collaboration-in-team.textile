@@ -73,9 +73,6 @@ bq. @arlobelshee This is where I am. Everything below this is a copy from the or
 
 
 
-Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
-
-This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
 
 The same is true for interactions between teams. Coordination between two teams does not carry a big overhead cost - but trying to get true collaboration between five-six teams is often very hard and introduces a lot of overhead. Usually a better way to go is to reduce the required degree of interaction between these teams.
 
