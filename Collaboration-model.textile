@@ -4,6 +4,12 @@ bq. @arlobelshee We should be more specific / precise in our use of terms. In pa
 
 bq. An exception exists, of course, for when we are specifically attempting to co-mingle the issue. For example, I still want to use the word Collaboration in the model's name. That will help people who are not yet thinking about distinctions orient on the whole.
 
+bq. The other three docs have not been cross-linked into the right places. They are at:
+* [[collaboration in team]]
+* [[collaboration between teams]]
+* [[collaboration working out loud]]
+
+
 h1. The road to collaboration
 
 We are creating this model to help people get a realistic assessment of where they are. Then they can see what is possible and what they could do to get there. The model is only useful if it helps individual teams take specific actions to improve the way they work.

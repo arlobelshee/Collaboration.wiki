@@ -1,10 +1,11 @@
-You probably came for the [[collaboration model]]. It is a work in progress. In addition to the core model, there are 3 scope-specific description pages. Each describes one part of the model in more detail. These are:
+This site contains two sets of documents.
 
-* [[collaboration in team]]
-* [[collaboration between teams]]
-* [[collaboration working out loud]]
+The [[collaboration model]] provides a descriptive framework. This document simply describes different levels of collaboration and the contexts in which they apply. It also includes a self-assessment tool which you can use to understand your current situation, get awareness about what else may be possible, and identify aspects of your situation that are blocking improved collaboration.
 
-Probably the most useful starting place would be [[using the collaboration model to improve your team]].
+The [[collaboration recipes]] provide prescriptive guidance. They show how to use the model to address specific collaboration problems as well as general approaches to increase your overall level of collaboration.
+
+Contributing
+------------
 
 While working on the model, you might find use in the [[whiteboard photos]] from our initial discussion.
 
