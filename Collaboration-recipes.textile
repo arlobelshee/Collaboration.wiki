@@ -9,7 +9,7 @@ Both sets of recipes are open-ended. Please add more. If you wish to add your re
 h2. Assessment Recipes
 
 |_. Recipe |_. Notes |
-|  |  |
+| [[Fluency examples]] | Assesses the degree to which you have fluent proficiency at each level. |
 
 h2. General-purpose Recipes
 
