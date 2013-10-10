@@ -1,26 +1,67 @@
 # Print out one copy of the worksheet for each context. You will need:
-#* One copy of the Interaction Levels worksheet for your team.
-#* One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
-#* One copy of the Working Out Loud worksheet.
-# Identify the scope to which each applies.
-# Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
-# Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
-# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
-# Use the Improving your situation section, below, to identify your goal state and next step.
+#* The My Team worksheet.
+#* One copy of the With Another Team worksheet for each partner team or category of similar partner teams.
+#* The Working Out Loud worksheet.
+# Gather evidence.
+#* Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
+#* Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
+#* Fill in the third column for each cross-team interaction. For each box, gather evidence of things that require that level in order for your project to succeed.
+# Record your current state:
+#* You are fluent at any level where you have supporting evidence and no evidence of occasional failure.
+#* You are aspiring to any level for which you have evidence of both success and failure. Fill those in.
+#* For cross-team relationships, the current required level is the highest level for which you found evidence.
+# Discuss and pick your end goal and next step. Use general-purpose recipes to help pick targets.
+# Use special-purpose recipes to define an action plan that will help you accomplish your next step.
 
 ----
 
-h2. Context: ___________________________________
+h2. My Team
 
 |_. Degree |_. Supporting evidence |_. Counter-examples |
-| Competetive | | |
+| Competitive | | |
 | Conglomeration | | |
 | Coordination | | |
 | Cooperation | | |
 | Collaboration | | |
 
-End goal: ___________________________________
-Next target: ___________________________________
+h3. Current State
+
+Currently fluent at: ___________________________________
+
+Currently aspiring to: ___________________________________
+
+h3. Aspiration
+
+End goal: Collaboration
+
+What is the next target? ___________________________________
+
+----
+
+h2. With Team(s): ___________________________________
+
+|_. Degree |_. Supporting evidence |_. Counter-examples |_. Required because |
+| Competitive | | | |
+| Conglomeration | | | |
+| Coordination | | | |
+| Cooperation | | | |
+| Collaboration | | | |
+
+h3. Current State
+
+Currently fluent at: ___________________________________
+
+Currently aspiring to: ___________________________________
+
+Relationship currently requires: ___________________________________
+
+h3. Aspiration
+
+By reducing requirements, what level would you like your relationship to require? ___________________________________
+
+What is the next requirement to remove? ___________________________________
+
+Assuming the current level of fluency is below the desired level of interaction for this relationship, what is the next target level? ___________________________________
 
 ----
 
@@ -33,7 +74,14 @@ h2. Working Out Loud
 | Participatory | | |
 | Visible | | |
 
-End goal: ___________________________________
-Next target: ___________________________________
+h3. Current State
 
-----
+Currently fluent at: ___________________________________
+
+Currently aspiring to: ___________________________________
+
+h3. Aspiration
+
+What is the end goal state? ___________________________________
+
+What is the next target? ___________________________________
