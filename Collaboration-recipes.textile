@@ -1,9 +1,15 @@
 We have 2 categories of recipes.
 
+* Assessment recipes help you identify your team's current level(s) of interaction by scope.
 * General-purpose recipes help you improve your overall level of interaction. They make your team better.
 * Special-purpose recipes help you solve a particular problem. You pick them by the pain point you are feeling, and they cure that one ill.
 
-Both sets of recipes are open-ended. Please add more. If you wish to add your recipe to this list, contact @arlobelshee.
+Both sets of recipes are open-ended. Please add more. If you wish to add your recipe to this list, contact @arlobelshee. Better yet, send a pull request.
+
+h2. Assessment Recipes
+
+|_. Recipe |_. Notes |
+|  |  |
 
 h2. General-purpose Recipes
 
@@ -18,4 +24,4 @@ h2. General-purpose Recipes
 h2. Special-purpose Recipes
 
 |_. Scope |_. Level |_. Pain point |_. Recipe |_. Notes |
-
+|  |  |  |  |  |
