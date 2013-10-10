@@ -52,48 +52,6 @@ This model is used slightly differently at each scope. It is intended to be used
 
 Each of the 3 scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages decribe one context each. They identify new behaviors yyou will need to express, practices you can do to make the behaviors easier, skills you will need to learn and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the team / system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
 
-h2. Assessment
-
-# Print out one copy of the worksheet for each context. You will need:
-#* One copy of the Interaction Levels worksheet for your team.
-#* One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
-#* One copy of the Working Out Loud worksheet.
-# Identify the scope to which each applies.
-# Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
-# Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
-# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
-# Use the Improving your situation section, below, to identify your goal state and next step.
-
-----
-
-Context: ___________________________________
-
-|_. Degree |_. Supporting evidence |_. Counter-examples |
-| Competetive | | |
-| Conglomeration | | |
-| Coordination | | |
-| Cooperation | | |
-| Collaboration | | |
-
-End goal: ___________________________________
-Next target: ___________________________________
-
-----
-
-Working Out Loud
-
-|_. Degree |_. Supporting evidence |_. Counter-examples |
-| Secrecy | | |
-| Obscurity | | |
-| Upon Request | | |
-| Participatory | | |
-| Visible | | |
-
-End goal: ___________________________________
-Next target: ___________________________________
-
-----
-
 h2. Setting the right goal
 
 The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
