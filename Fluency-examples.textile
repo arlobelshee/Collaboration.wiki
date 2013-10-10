@@ -1,0 +1,39 @@
+# Print out one copy of the worksheet for each context. You will need:
+#* One copy of the Interaction Levels worksheet for your team.
+#* One copy of the Interaction Levels worksheet for each partner team or category of similar partner teams.
+#* One copy of the Working Out Loud worksheet.
+# Identify the scope to which each applies.
+# Fill in the first column. For each box, gather evidence that your team acts in that state at least some of the time.
+# Fill in the second column. For each box, gather evidence that your team sometimes does not act in that state.
+# You are fluent at any level where you have supporting evidence and no evidence of occasional failure. You are aspiring to any level for which you have evidence of both success and failure.
+# Use the Improving your situation section, below, to identify your goal state and next step.
+
+----
+
+h2. Context: ___________________________________
+
+|_. Degree |_. Supporting evidence |_. Counter-examples |
+| Competetive | | |
+| Conglomeration | | |
+| Coordination | | |
+| Cooperation | | |
+| Collaboration | | |
+
+End goal: ___________________________________
+Next target: ___________________________________
+
+----
+
+h2. Working Out Loud
+
+|_. Degree |_. Supporting evidence |_. Counter-examples |
+| Secrecy | | |
+| Obscurity | | |
+| Upon Request | | |
+| Participatory | | |
+| Visible | | |
+
+End goal: ___________________________________
+Next target: ___________________________________
+
+----
