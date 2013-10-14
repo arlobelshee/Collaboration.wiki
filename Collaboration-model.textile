@@ -196,6 +196,7 @@ h2. Conglomeration within team
 h2. Coordination within team
 
 h2. Cooperation within team 
+
 h3. Indicators 
 * Work products are broken into tasks as a team. Each task is assigned to a specific person, but each work product involves multiple people.
 * People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
