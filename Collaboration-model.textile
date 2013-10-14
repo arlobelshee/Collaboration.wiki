@@ -237,6 +237,7 @@ h3. Actions to take
 * Empathy
 
 h2. Coordination with near-org teams
+
 h3. Indicators
 * Communication between teams through delegate
 * Work coordinated through deadlines, milestones, handovers
