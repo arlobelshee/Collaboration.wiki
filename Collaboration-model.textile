@@ -246,6 +246,7 @@ h3. Blockers
 * Unclear team goals, no roadmap or knowledge of which systems to build
 
 h2. Cooperation with near-org teams
+
 h3. Indicators
 * Direct team-to-team communication between the people doing the specific work item 
 * Default to low-interruption communications (email instead of face to face)
