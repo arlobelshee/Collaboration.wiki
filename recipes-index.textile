@@ -24,4 +24,4 @@ h2. General-purpose Recipes
 h2. Special-purpose Recipes
 
 |_. Scope |_. Level |_. Pain point |_. Recipe |_. Notes |
-| Within team  | ?  | Friction caused by styles  | Understanding problem-solving styles | Basadur problem-solving profile |
+| Within team  | ?  | Friction caused by styles  | [[Understanding problem-solving styles]] | Basadur problem-solving profile |
