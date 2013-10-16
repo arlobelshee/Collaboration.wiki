@@ -64,7 +64,7 @@ This is not always possible. Some experiences will be large enough that hundreds
 
 h2. Improving your situation
 
-This differs somewhat based on which interaction scope you are trying to improve. Each scop-specific document gives scope-specific details. However, there are also some commonalities between scopes.
+This differs somewhat based on which interaction scope you are trying to improve. Each scope-specific document gives scope-specific details. However, there are also some commonalities between scopes.
 
 Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
 
