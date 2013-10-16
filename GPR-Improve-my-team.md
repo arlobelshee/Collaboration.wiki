@@ -1,4 +1,4 @@
-aka "Getting your own nest in order"
+### aka "Getting your own nest in order"
 
 In this recipe, you increase the level of collaboration within your own team and you reduce the level of collaboration required with other teams. Note: you are not decreasing your level of collaboration with other teams. You are decreasing the level that will be needed in order to succeed.
 
