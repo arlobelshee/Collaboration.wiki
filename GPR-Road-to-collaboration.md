@@ -48,16 +48,16 @@ The fastest path to any given level is to assess your current state, agree with 
 
 Your actions will generally fall into one of two camps:
 
-# Decrease the level of collaboration required between teams to deliver customer value.
-# Help a team become fluent at a level of collaboration to which it is currently aspiring.
+* Decrease the level of collaboration required between teams to deliver customer value.
+* Help a team become fluent at a level of collaboration to which it is currently aspiring.
 
 You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
 
 In general, I recommend that a team sequence its improvements into a set of phases:
 
-# [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
-# [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
-# [[Working out loud | GPR-Working out loud]] (aka "Influence people")
+* [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
+* [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
+* [[Working out loud | GPR-Working out loud]] (aka "Influence people")
 
 ----
 
@@ -66,13 +66,13 @@ bq. @arlobelshee The below need to be refactored to take the above into account.
 ## Different sorts of connections
 
 Product connection - both teams are building the same product, or parts of the same product family.
-- Remove connection - decouple products, so they can be separately built, released and sold
+* Remove connection - decouple products, so they can be separately built, released and sold
 
 Technical connection - both teams are using the same system/service/codebase/component/...
-- Remove connection - No code ownership, decouple architecture/systems, ...
+* Remove connection - No code ownership, decouple architecture/systems, ...
 
 Knowledge connection - one team has knowledge or skills that the other team need
-- Remove connection - knowledge sharing, move person with skill
+* Remove connection - knowledge sharing, move person with skill
 
 ## Leadership jobs that are handled by formal role assignments
 
