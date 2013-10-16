@@ -93,9 +93,9 @@ You rarely need to help a team aspire to a higher level of collaboration. Humans
 
 In general, I recommend that a team sequence its improvements into a set of phases:
 
-# [[GPR Improve my team]] (aka "Get your own nest in order")
-# [[GPR Improve partner relations]] (aka "Make friends")
-# [[GPR Working out loud]] (aka "Influence people")
+# [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
+# [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
+# [[Working out loud | GPR-Working out loud]] (aka "Influence people")
 
 ----
 
