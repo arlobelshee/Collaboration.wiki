@@ -1,4 +1,4 @@
-.h3 aka Make friends
+### aka Make friends
 
 Here you are focusing on your adjacent teams. Get fluent at the levels that are necessary for your business. Most teams typically have a couple or a few other teams with which they need to cooperate or even collaborate. Find those. Make friends. Become fluent at your goal level.
 
