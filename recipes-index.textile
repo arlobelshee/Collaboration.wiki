@@ -16,12 +16,12 @@ h2. Assessment Recipes
 h2. General-purpose Recipes
 
 |_. Purpose |_. Recipe |_. Notes |
+| Improve all aspects | [[Road to collaboration | GPR-Road to collaboration]] | A coordinated path to improve across all three contexts at once. |
 | Improve my team internally | [[Improve my team|GPR-Improve my team]] | Takes you all the way along the road from your current level of interaction to full Collaboration. |
 | Improve interactions with partner teams | [[Improve partner relations|GPR-Improve partner relations]] | |
 | Learn to work out loud | [[Working out loud|GPR-Working out loud]] | |
 | Contributing to others | [[Working with the loud|GPR-Working with the loud]] | How to work well with a team that is working out loud and contribute to their success - without having to expend much of your time. |
 | Supporting anonymous learning | [[Anonymous learning|GPR-Anonymous learning]] | A hubs and spokes approach. How to identify the sets of information for which you could be a hub. How to be a successful hub. How to be a succcessful spoke and learn from other hubs. |
-| Improve all aspects | [[Road to collaboration|GPR-Road to collaboration]] | A coordinated path to improve across all three contexts at once. |
 
 h2. Special-purpose Recipes
 
