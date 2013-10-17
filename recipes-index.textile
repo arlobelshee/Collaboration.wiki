@@ -8,12 +8,12 @@ We have three categories of recipes:
 
 Both sets of recipes are open-ended. Please add more. If you wish to add your recipe to this list, contact @arlobelshee. Better yet, send a pull request.
 
-h2. Assessment Recipes
+h2. Assessment recipes
 
 |_. Recipe |_. Notes |
 | [[Fluency examples|AR-Fluency examples]] | Assesses the degree to which you have fluent proficiency at each level. |
 
-h2. General-purpose Recipes
+h2. General-purpose recipes
 
 |_. Purpose |_. Recipe |_. Notes |
 | Improve all aspects | [[Road to collaboration | GPR-Road to collaboration]] | A coordinated path to improve across all three contexts at once. |
@@ -23,7 +23,7 @@ h2. General-purpose Recipes
 | Contributing to others | [[Working with the loud|GPR-Working with the loud]] | How to work well with a team that is working out loud and contribute to their success - without having to expend much of your time. |
 | Supporting anonymous learning | [[Anonymous learning|GPR-Anonymous learning]] | A hubs and spokes approach. How to identify the sets of information for which you could be a hub. How to be a successful hub. How to be a succcessful spoke and learn from other hubs. |
 
-h2. Special-purpose Recipes
+h2. Special-purpose recipes
 
 |_. Scope |_. Level |_. Pain point |_. Recipe |_. Notes |
 | Within team  | ?  | Friction caused by style differences  | [[SPR-Understanding problem-solving styles]] | Basadur Creative Problem-solving Profile |
