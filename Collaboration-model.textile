@@ -64,7 +64,7 @@ Technical connection - both teams are using the same system/service/codebase/com
 Knowledge connection - one team has knowledge or skills that the other team need
 * Remove connection - knowledge sharing, move person with skill
 
-## Leadership jobs that are handled by formal role assignments
+h2. Leadership jobs that are handled by formal role assignments
 
 Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
 
@@ -77,9 +77,9 @@ Designated leaders start with all responsibilities that are not part of actually
 * Addressing interpersonal issues - mostly shared with collaboration
 * Hold the product vision - shared with cooperation
 
-# Achieving the various levels by scope, old version
+h1. Achieving the various levels by scope, old version
 
-## Patterns (dump of notes)
+h2. Patterns (dump of notes)
 
 Coordination
 
@@ -121,87 +121,87 @@ Exercises
 
 
 
-## Conglomeration within team
+h2. Conglomeration within team
 
-## Coordination within team
+h2. Coordination within team
 
-# Cooperation within team 
+h1. Cooperation within team 
 
-### Indicators 
+h3. Indicators 
 * Work products are broken into tasks as a team. Each task is assigned to a specific person, but each work product involves multiple people.
 * People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
 
-### Skills needed
+h3. Skills needed
 * Modes of communication
 * Feedback - give and receive
 * Trust - share your objectives and goals
 * Work out loud
 
-### Blockers
+h3. Blockers
 * Team members do not know each other
 * Lack of working agreements
 * Fear of losing independence, privacy
 
-### Actions to take
+h3. Actions to take
 * Play together
 * Mob together
 * Chartering
 * Clarify roles and responsibilities
 
-## Collaboration within team
+h2. Collaboration within team
 
-### Indicators
+h3. Indicators
 * “Strong opinions held lightly”
 * High metacognition within the team. Many team members are aware of the team dynamics and actively attempting to improve them.
 
-### Skills needed
+h3. Skills needed
 * See beyond roles and responsibilities
 
-### Blockers
+h3. Blockers
 * Individual commitments
 * Multi-utilization (team members works on several projects)
 * Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space)
 * Insufficient access to grow or maintain trust
 
-### Actions to take
+h3. Actions to take
 * Empathy
 
-## Coordination with near-org teams
+h2. Coordination with near-org teams
 
-### Indicators
+h3. Indicators
 * Communication between teams through delegate
 * Work coordinated through deadlines, milestones, handovers
 
-### Blockers
+h3. Blockers
 * Unclear team goals, no roadmap or knowledge of which systems to build
 
-## Cooperation with near-org teams
+h2. Cooperation with near-org teams
 
-### Indicators
+h3. Indicators
 * Direct team-to-team communication between the people doing the specific work item 
 * Default to low-interruption communications (email instead of face to face)
 
-### Actions to take
+h3. Actions to take
 * Team mapping - related teams
 * Joint team building (getting to know team members on other teams)
 * Make other team goals explicit, visible
 
-### Blockers
+h3. Blockers
 
-## Collaboration with near-org teams
+h2. Collaboration with near-org teams
 
-### Indicators
+h3. Indicators
 * Default to high-bandwidth communications (face to face over email)
 
-## Cooperation across experience
+h2. Cooperation across experience
 
-## Collaboration across experience
+h2. Collaboration across experience
 
-# Notes & removed stuff
+h1. Notes & removed stuff
 
 These things have been removed from the main flow or are commentary. Might want them; want to keep them in mind. But they are not yet intended to be part of the final work.
 
-## Levels?
+h2. Levels?
 
 # Individual focus
 # Discipline focus (discipline, component, tech - “people that are similar to me within the team”
