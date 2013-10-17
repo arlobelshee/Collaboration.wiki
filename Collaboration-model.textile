@@ -1,6 +1,6 @@
-bq. @arlobelshee We should be more specific / precise in our use of terms. In particular, we are using "collaboration" very freely in this document. That's a problem because we are also trying to have "collaboration" get defined, explicitly, to be the top level on the scale. We should figure out other terms to use in other cases. For example, I've been tossing around levels/degrees/methods of interaction when talking about the whole scale. When talking about how two teams are interacting, I try to use the specific level name. When I mean the general case, I try to use interaction. I'm not sure that that is the term we actually want to use, but I think we should pull off of collaboration now & thus only use it when we are explicitly meaning the top-level.
+bq. @arlobelshee: We should be more specific / precise in our use of terms. In particular, we are using "collaboration" very freely in this document. That's a problem because we are also trying to have "collaboration" get defined, explicitly, to be the top level on the scale. We should figure out other terms to use in other cases. For example, I've been tossing around levels/degrees/methods of interaction when talking about the whole scale. When talking about how two teams are interacting, I try to use the specific level name. When I mean the general case, I try to use interaction. I'm not sure that that is the term we actually want to use, but I think we should pull off of collaboration now & thus only use it when we are explicitly meaning the top-level.
 
-bq. An exception exists, of course, for when we are specifically attempting to co-mingle the issue. For example, I still want to use the word Collaboration in the model's name. That will help people who are not yet thinking about distinctions orient on the whole.
+bq. @arlobelshee: An exception exists, of course, for when we are specifically attempting to co-mingle the issue. For example, I still want to use the word Collaboration in the model's name. That will help people who are not yet thinking about distinctions orient on the whole.
 
 This model is an attempt to help people understand the scopes in which they interact and the degree to which they collaborate in each scope.
 
@@ -30,7 +30,7 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 
 ----
 
-## How to use the model
+h2. How to use the model
 
 The model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction. Each team also applies it individually to improve its ability to work out loud.
 
