@@ -33,18 +33,3 @@ Think of it like a startup: if these 8ish people were the only employees, would 
 You don't need to progress through all of the stages. It is possible to bypass several in the middle. That said, blockers at any level will prevent attaining that level or any above it. Therefore you will have to eliminate all blockers at all levels if you want to attain full collaboration.
 
 The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
-
-----
-
-## Leadership jobs that are handled by formal role assignments
-
-Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
-
-* Assignment of work - shared with collaboration
-* Task breakdown - shared with cooperation
-* Team process - shared with collaboration
-* Culture - shared with high collaboration
-* HR / reviews - remain manager’s responsibility
-* feedback - shared with cooperation
-* Addressing interpersonal issues - mostly shared with collaboration
-* Hold the product vision - shared with cooperation
