@@ -8,12 +8,6 @@ Many "collaborative teams" are actually well-coordinated work groups. This may w
 
 Each person finds themselves in multiple different contexts, and interactions will be at different levels in different contexts.
 
-## How to use the model
-
-The model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction. Each team also applies it individually to improve its ability to work out loud.
-
-Each of the 3 scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages describe one context each. They identify new behaviors you will need to express, practices you can do to make the behaviors easier, skills you will need to learn and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the team / system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
-
 ## Setting the right goal
 
 The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
@@ -40,39 +34,7 @@ You don't need to progress through all of the stages. It is possible to bypass s
 
 The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
 
-
 ----
-
-
-## Taking actions
-
-Your actions will generally fall into one of two camps:
-
-* Decrease the level of collaboration required between teams to deliver customer value.
-* Help a team become fluent at a level of collaboration to which it is currently aspiring.
-
-You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
-
-In general, I recommend that a team sequence its improvements into a set of phases:
-
-* [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
-* [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
-* [[Working out loud | GPR-Working out loud]] (aka "Influence people")
-
-----
-
-bq. @arlobelshee The below need to be refactored to take the above into account.
-
-## Different sorts of connections
-
-Product connection - both teams are building the same product, or parts of the same product family.
-* Remove connection - decouple products, so they can be separately built, released and sold
-
-Technical connection - both teams are using the same system/service/codebase/component/...
-* Remove connection - No code ownership, decouple architecture/systems, ...
-
-Knowledge connection - one team has knowledge or skills that the other team need
-* Remove connection - knowledge sharing, move person with skill
 
 ## Leadership jobs that are handled by formal role assignments
 
