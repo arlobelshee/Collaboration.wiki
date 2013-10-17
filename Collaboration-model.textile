@@ -4,7 +4,7 @@ bq. An exception exists, of course, for when we are specifically attempting to c
 
 This model is an attempt to help people understand the scopes in which they interact and the degree to which they collaborate in each scope.
 
-There are 3 different scopes for interaction:
+There are three different scopes for interaction:
 
 # *In team:* Within my cross-functional team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
 # *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
@@ -28,50 +28,26 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 # *Participatory:* The team still performs its own work as per Upon Request. However, it is now participating in the workstreams of other teams that are at higher levels. Team members observe Visible teams, participate in their discussions, like/+1 their ideas, and comment on or even contribute to their work products. The team views this interaction with other teams is part of their job. It also uses these interactions to find teams with which to make a more formal interaction relationship.
 # *Visible:* The team stores all of its work in discoverable locations. Wiithout their awareness, anyone in their company or community can look at any of their work products at any time. The team holds discussions using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients. It also creates summaries & getting started info. This is used both to ramp up new team members and to help non-members orient and quickly join the workstream.
 
-h2. Setting the right goal
-
-The most important level is your fluency, not your aspiration. Collaboration comes from trust. Trust comes from trustworthiness. And trustworthiness is driven by how you perform on your worst days, not on your best days. So if you want to attain a particular outcome, you need to be fluent at that level.
-
-Higher levels of interaction have higher costs. The more people who are involved in each context, the higher the cost for each level. With large contexts, often collaboration is not necessary or not possible. Simply aligning goals and then coordinating may be sufficient&mdash;especially if each team is internally collaborative.
-
-For example, if you can align each small team to an end-user value stream, then you eliminate many dependencies between them. Customer scenarios can be shipped from a single team. This reduces the required level of interaction between teams and gives you a better product at a lower cost.
-
-This is not always possible. Some experiences will be large enough that hundreds of people need to be involved. But it is always worth looking, first, to see if you could simply focus a small team tightly around the precise business value and deliver that, then conglomerate that with other teams doing the same.
-
-h2. Improving your situation
-
-This differs somewhat based on which interaction scope you are trying to improve. Each scope-specific document gives scope-specific details. However, there are also some commonalities between scopes.
-
-Collaboration requires strong connections between every part. Maintaining each connection carries a time and communication overhead. The benefits of collaboration are big - but as the number of parts grows, the overhead quickly grows bigger and close collaboration might not be worth the extra cost.
-
-This is why it is generally easier to get collaboration in a small team, and why a larger group of 10+ people will rarely have collaboration between the whole team, but instead tends to break into collaborative teams.
-
-Therefore your first step will probably be to create a cross-functional real team of 6-12 individuals (8 being optimal from a team dynamics perspective). Everyone should know who is in the team and who is not. The team should have all skills that are needed in order to deliver value to the customer.
-
-Think of it like a startup: if these 8ish people were the only employees, would they provide value that customers would buy?
-
-You don't need to progress through all of the stages. It is possible to bypass several in the middle. That said, blockers at any level will prevent attaining that level or any above it. Therefore you will have to eliminate all blockers at all levels if you want to attain full collaboration.
-
-The fastest path to any given level is to assess your current state, agree with the whole team on your destination, and start acting as if you were at the target level. As a team, identify all blockers that apply to you for all levels between your current and goal levels. Then resolve them all at once. Many of the blockers can be resolved by simple team agreement + a history of everyone working in alignment with the team's agreement. This is why working as if you were at the target level works so well: it builds that history of success and that builds real trust.
-
-
 ----
 
+## How to use the model
 
-h2. Taking actions
+The model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction. Each team also applies it individually to improve its ability to work out loud.
 
-Your actions will generally fall into one of two camps:
+Each of the three scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages describe one context each:
+
+# [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
+# [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
+# [[Working out loud | GPR-Working out loud]] (aka "Influence people")
+
+These pages identify new behaviors you will need to express, practices you can do to make the behaviors easier, skills you will need to learn and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the team / system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
+
+In general, we recommend that a team sequence its improvements into three phases, mapping to the three contexts listed above. You will likely find that your improvement actions fall into one of two camps:
 
 # Decrease the level of collaboration required between teams to deliver customer value.
 # Help a team become fluent at a level of collaboration to which it is currently aspiring.
 
 You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
-
-In general, I recommend that a team sequence its improvements into a set of phases:
-
-# [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
-# [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
-# [[Working out loud | GPR-Working out loud]] (aka "Influence people")
 
 ----
 
@@ -80,15 +56,15 @@ bq. @arlobelshee The below need to be refactored to take the above into account.
 h2. Different sorts of connections
 
 Product connection - both teams are building the same product, or parts of the same product family.
-- Remove connection - decouple products, so they can be separately built, released and sold
+* Remove connection - decouple products, so they can be separately built, released and sold
 
 Technical connection - both teams are using the same system/service/codebase/component/...
-- Remove connection - No code ownership, decouple architecture/systems, ...
+* Remove connection - No code ownership, decouple architecture/systems, ...
 
 Knowledge connection - one team has knowledge or skills that the other team need
-- Remove connection - knowledge sharing, move person with skill
+* Remove connection - knowledge sharing, move person with skill
 
-h2. Leadership jobs that are handled by formal role assignments
+## Leadership jobs that are handled by formal role assignments
 
 Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
 
@@ -101,9 +77,9 @@ Designated leaders start with all responsibilities that are not part of actually
 * Addressing interpersonal issues - mostly shared with collaboration
 * Hold the product vision - shared with cooperation
 
-h1. Achieving the various levels by scope, old version
+# Achieving the various levels by scope, old version
 
-h2. Patterns (dump of notes)
+## Patterns (dump of notes)
 
 Coordination
 
@@ -145,87 +121,87 @@ Exercises
 
 
 
-h2. Conglomeration within team
+## Conglomeration within team
 
-h2. Coordination within team
+## Coordination within team
 
-h2. Cooperation within team 
+# Cooperation within team 
 
-h3. Indicators 
+### Indicators 
 * Work products are broken into tasks as a team. Each task is assigned to a specific person, but each work product involves multiple people.
 * People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
 
-h3. Skills needed
+### Skills needed
 * Modes of communication
 * Feedback - give and receive
 * Trust - share your objectives and goals
 * Work out loud
 
-h3. Blockers
+### Blockers
 * Team members do not know each other
 * Lack of working agreements
 * Fear of losing independence, privacy
 
-h3. Actions to take
+### Actions to take
 * Play together
 * Mob together
 * Chartering
 * Clarify roles and responsibilities
 
-h2. Collaboration within team
+## Collaboration within team
 
-h3. Indicators
+### Indicators
 * “Strong opinions held lightly”
 * High metacognition within the team. Many team members are aware of the team dynamics and actively attempting to improve them.
 
-h3. Skills needed
+### Skills needed
 * See beyond roles and responsibilities
 
-h3. Blockers
+### Blockers
 * Individual commitments
 * Multi-utilization (team members works on several projects)
 * Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space)
 * Insufficient access to grow or maintain trust
 
-h3. Actions to take
+### Actions to take
 * Empathy
 
-h2. Coordination with near-org teams
+## Coordination with near-org teams
 
-h3. Indicators
+### Indicators
 * Communication between teams through delegate
 * Work coordinated through deadlines, milestones, handovers
 
-h3. Blockers
+### Blockers
 * Unclear team goals, no roadmap or knowledge of which systems to build
 
-h2. Cooperation with near-org teams
+## Cooperation with near-org teams
 
-h3. Indicators
+### Indicators
 * Direct team-to-team communication between the people doing the specific work item 
 * Default to low-interruption communications (email instead of face to face)
 
-h3. Actions to take
+### Actions to take
 * Team mapping - related teams
 * Joint team building (getting to know team members on other teams)
 * Make other team goals explicit, visible
 
-h3. Blockers
+### Blockers
 
-h2. Collaboration with near-org teams
+## Collaboration with near-org teams
 
-h3. Indicators
+### Indicators
 * Default to high-bandwidth communications (face to face over email)
 
-h2. Cooperation across experience
+## Cooperation across experience
 
-h2. Collaboration across experience
+## Collaboration across experience
 
-h1. Notes & removed stuff
+# Notes & removed stuff
 
 These things have been removed from the main flow or are commentary. Might want them; want to keep them in mind. But they are not yet intended to be part of the final work.
 
-h2. Levels?
+## Levels?
 
 # Individual focus
 # Discipline focus (discipline, component, tech - “people that are similar to me within the team”
