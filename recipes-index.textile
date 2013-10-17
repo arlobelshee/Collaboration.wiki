@@ -1,4 +1,6 @@
-We have three categories of recipes.
+bq. @kentsu66 The editor in me REALLY wants to change the title to title case, but I can't figure out how -- it's apparently seen as trying to create a new file with the same name.
+
+We have three categories of recipes:
 
 # Assessment recipes help you identify your team's current level(s) of interaction by scope.
 # General-purpose recipes help you improve your overall level of interaction. They make your team better.
