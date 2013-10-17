@@ -53,30 +53,6 @@ You rarely need to help a team aspire to a higher level of collaboration. Humans
 
 bq. @arlobelshee The below need to be refactored to take the above into account.
 
-h2. Different sorts of connections
-
-Product connection - both teams are building the same product, or parts of the same product family.
-* Remove connection - decouple products, so they can be separately built, released and sold
-
-Technical connection - both teams are using the same system/service/codebase/component/...
-* Remove connection - No code ownership, decouple architecture/systems, ...
-
-Knowledge connection - one team has knowledge or skills that the other team need
-* Remove connection - knowledge sharing, move person with skill
-
-h2. Leadership jobs that are handled by formal role assignments
-
-Designated leaders start with all responsibilities that are not part of actually doing the work. As we go up levels we take away responsibilities. They become responsibilities for all members of  the team to share.
-
-* Assignment of work - shared with collaboration
-* Task breakdown - shared with cooperation
-* Team process - shared with collaboration
-* Culture - shared with high collaboration
-* HR / reviews - remain manager’s responsibility
-* feedback - shared with cooperation
-* Addressing interpersonal issues - mostly shared with collaboration
-* Hold the product vision - shared with cooperation
-
 h1. Achieving the various levels by scope, old version
 
 h2. Patterns (dump of notes)
@@ -91,19 +67,15 @@ Common patterns
 - Up-front planning needed
 - Milestones, deadlines
 
-
 Cooperation
 
 Common patterns
 - Defined roles
 - Focus on resource efficiency
 
-
 Exercises
 - Market of skills / team chartering
 - Understanding of everyone's goal
-- 
-
 
 Collaboration
 
@@ -116,10 +88,6 @@ Common patterns
 Exercises
 - Definition of team
 - Shared goal, vision
-- 
-
-
-
 
 h2. Conglomeration within team
 
