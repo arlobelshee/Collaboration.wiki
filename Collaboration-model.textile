@@ -80,6 +80,7 @@ h3. Skills needed
 * Trust - sharing objectives and goals
 * Roles - being comfortable with letting go of strict assignments and responsibilities
 * Team empowerment - taking actions, setting goals
+* While doing the above, maintaining benefit to each individual member
 
 h3. Blockers
 * Individual commitments
