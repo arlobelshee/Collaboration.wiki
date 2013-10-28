@@ -28,7 +28,9 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 # *Participatory:* The team still performs its own work as per Upon Request. However, it is now participating in the workstreams of other teams that are at higher levels. Team members observe Visible teams, participate in their discussions, like/+1 their ideas, and comment on or even contribute to their work products. The team views this interaction with other teams is part of their job. It also uses these interactions to find teams with which to make a more formal interaction relationship.
 # *Visible:* The team stores all of its work in discoverable locations. Wiithout their awareness, anyone in their company or community can look at any of their work products at any time. The team holds discussions using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients. It also creates summaries & getting started info. This is used both to ramp up new team members and to help non-members orient and quickly join the work stream.
 
-h1. Interaction within your team, in detail
+The rest of this model details each level. It indicates the common patterns we have observed in teams at each level.
+
+h1. Interaction within your team
 
 h2. Conglomeration within a team
 
@@ -105,10 +107,6 @@ h2. Collaboration between teams
 
 h3. Indicators
 * Default to high-bandwidth communications (face to face over email)
-
-h2. Cooperation across experience
-
-h2. Collaboration across experience
 
 h1. Interacting with the rest of your communities
 
