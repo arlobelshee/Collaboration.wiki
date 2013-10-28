@@ -43,10 +43,16 @@ h3. Indicators
 * People issues are dealt with via 1:1s with managers. Managers are no longer deciding work breakdowns; they spend time managing the team’s process and .
 
 h3. Skills needed
-* Modes of communication
-* Feedback - give and receive
-* Trust - share your objectives and goals
-* Work out loud
+* Different modes of communication - knowledge of and how to apply
+* Communication - being direct and speaking intentions
+* Communication - being aware of other / partner and empathizing
+* Co-learning - seek partner when there is something I don't know
+* Feedback - how to give and receive effectively; soliciting it proactively
+* Trust - sharing objectives and goals
+* Roles - being comfortable with letting go
+* Working out loud (not sure what this means)
+* Team empowerment - taking actions, setting goals
+* While doing the above, maintaining benefit to each individual member
 
 h3. Blockers
 * Team members do not know each other
