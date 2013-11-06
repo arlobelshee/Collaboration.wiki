@@ -32,6 +32,8 @@ bq. @arlobelshee: This is off the top of my head. It would be better to go grab 
 
 The rest of this model details each level. It indicates the common patterns we have observed in teams at each level.
 
+bq. @arlobelshee The rest of this is too dry. We need some evocative examples. Also the Actions sections belong in special purpose recipes - they are techniquest to move from one level to another. Not sure, but skills may be the same.
+
 h1. Interaction within your team
 
 h2. Conglomeration within a team
