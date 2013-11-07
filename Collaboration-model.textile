@@ -35,6 +35,7 @@ The rest of this model details each level. It indicates the common patterns we h
 bq. @arlobelshee The rest of this is too dry. We need some evocative examples. Also the Actions sections belong in special purpose recipes - they are techniquest to move from one level to another. Not sure, but skills may be the same.
 
 h1. Interaction within your team
+Note: There is no section for Competition because it is assumed to be undesirable and therefore there is no need to describe the skills needed.
 
 h2. Conglomeration within a team
 
@@ -43,14 +44,15 @@ h3. Indicators
 * Team members rarely need to communicate with each other. There is no need for a common process.
 * People succeed or fail independently. The product as a whole succeeds if at least some individuals succeed.
 * The work product consists of a bunch of independent pieces that can be used together or separately. Failure of one part does not break the whole product.
-* Managers make work breakdown decisions, then assign work to implementors.
+* Managers make work breakdown decisions, then assign work to implementers.
 
 h3. Skills needed
-* 
+* All of the basic skills one learns in school and other places about how to complete individual work assignments with high quality and on time.
 
 h3. Blockers
 * Large chunks of work that don't get broken down.
-* 
+* Managers who are indecisive or change assignments / priorities without warning and / or reason.
+* Lack of understanding about what the customer needs.
 
 h2. Coordination within a team
 
@@ -61,7 +63,9 @@ h3. Indicators
 * Roles and specialties exist. Each person is expected to perform their specialty, and only their specialty.
 
 h3. Skills needed
-* Negotiation - able to do through delegates
+* Negotiation - ability to work through delegates.
+* Altruism - willingness to help others even if it is viewed as delaying own work completion or success.
+* Prediction - ability to see roadblocks before they arrive, to warn others of pending delivery delays.
 
 h3. Blockers
 * Stack ranking with individual accountability. Prevents people being willing to take dependencies on any risky work being done by others. This dramatically increases total product size and complexity.
@@ -89,12 +93,6 @@ h3. Blockers
 * Anything which measures work output of team members against each other.
 * Lack of trust between team members - anything that makes one person suspect another is less qualified / capable / engaged.
 
-h3. Actions to take
-* Play together
-* Mob together
-* Chartering
-* Clarify roles and responsibilities
-
 h2. Collaboration within team
 
 h3. Indicators
@@ -110,26 +108,27 @@ h3. Skills needed
 * Trust - sharing objectives and goals
 * Roles - being comfortable with letting go of strict assignments and responsibilities
 * Team empowerment - taking actions, setting goals
-* Clear alignment between inidividual and team objectives, such that mutual benefit is obvious to all.
+* Clear alignment between individual and team objectives, such that mutual benefit is obvious to all.
 
 h3. Blockers
-* Individual commitments
-* Multi-utilization (team members work on several projects)
-* Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space)
-* Insufficient access to grow or maintain trust
-
-h3. Actions to take
-* Empathy
+* Individual commitments.
+* Multi-utilization (team members work on several projects).
+* Lack of access (people have unequal levels of access to other people in the team. For example, one team member telecommutes or one works in an office while the others are in a shared space).
+* Insufficient access to grow or maintain trust.
 
 h1. Interaction between your team and a partner team
 
 h2. Conglomeration between teams
 
 h3. Indicators 
-* 
+* Near total lack of awareness of what partner team is delivering, or when. And possibly even who is on the partner team.
+* No time spent on thinking about partnership opportunities.
+* No time spent on understanding the customer journey across different teams' deliverables.
+* Presence of scorecard that independently tracks each status of each team's objectives.
 
 h3. Skills needed
-* 
+* Ability to internalize and operationalize own team's part of larger vision for the group / org.
+* Ability to tune out problems other teams are having.
 
 h3. Blockers
 * Plan or product which prevents one team from having market success if the other fails to deliver.
@@ -137,39 +136,48 @@ h3. Blockers
 h2. Coordination between teams
 
 h3. Indicators 
-* 
+* Communication between teams through delegate.
+* Work coordinated through deadlines, milestones, and handoffs.
+* List of dependencies between own team and partner team(s).
+* Semi-regular meetings with partner team(s) to discuss schedule and blocking issues on dependencies.
+* Use of scorecard as discussion vehicle to identify points of interaction between teams and dependencies.
 
 h3. Skills needed
-* 
+* Ability to understand the interaction between own objectives and partner team(s)' to identify dependencies.
 
 h3. Blockers
-* 
-
-h3. Indicators
-* Communication between teams through delegate
-* Work coordinated through deadlines, milestones, handovers
-
-h3. Blockers
-* Unclear team goals, no roadmap or knowledge of which systems to build
+* Unclear team goals, no roadmap or knowledge of which systems to build.
+* Lack of awareness of who partner team(s) are.
+* Lack of understanding of what partner team(s) are delivering due to things like tenting (secrecy).
+* Failure to prioritize the time to have semi-regular sync meetings with partner team(s).
 
 h2. Cooperation between teams
 
 h3. Indicators
-* Direct team-to-team communication between the people doing the specific work item 
-* Default to low-interruption communications (email instead of face to face)
+* Direct team-to-team communication between the people doing the specific work items.
+* Default to low-interruption communications (email instead of face to face) but relying on more than just semi-regular sync meetings.
 
-h3. Actions to take
-* Team mapping - related teams
-* Joint team building (getting to know team members on other teams)
-* Make other team goals explicit, visible
+h3. Skills needed
+* Ability to conduct basic team- and trust-building exercises between teams.
+* Ability to make other team(s)' goals explicit and visible.
 
 h3. Blockers
-*
+* Lack of support by management for spending time on team and trust building.
 
 h2. Collaboration between teams
 
 h3. Indicators
-* Default to high-bandwidth communications (face to face over email)
+* Default to high-bandwidth communications (face to face over email).
+* Ability of person on other team to speak to own teams' current situation.
+
+h3. Skills needed
+* Fluency among critical mass of team members on communication and trust skills listed in individual collaboration section above.
+* Comfort with being flexible and adaptive depending on other teams' changing needs, not just own team's.
+
+h3. Blockers
+* Unequal support for collaborative work across all of the management teams involved.
+* Lack of alignment on priority of shared work.
+* Lack of (or delays in) access to information from partner teams.
 
 h1. Interacting with the rest of your communities
 
