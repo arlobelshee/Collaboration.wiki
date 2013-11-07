@@ -35,6 +35,7 @@ The rest of this model details each level. It indicates the common patterns we h
 bq. @arlobelshee The rest of this is too dry. We need some evocative examples. Also the Actions sections belong in special purpose recipes - they are techniquest to move from one level to another. Not sure, but skills may be the same.
 
 h1. Interaction within your team
+
 Note: There is no section for Competition because it is assumed to be undesirable and therefore there is no need to describe the skills needed.
 
 h2. Conglomeration within a team
