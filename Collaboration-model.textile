@@ -1,16 +1,12 @@
-bq. @arlobelshee: We should be more specific / precise in our use of terms. In particular, we are using "collaboration" very freely in this document. That's a problem because we are also trying to have "collaboration" get defined, explicitly, to be the top level on the scale. We should figure out other terms to use in other cases. For example, I've been tossing around levels/degrees/methods of interaction when talking about the whole scale. When talking about how two teams are interacting, I try to use the specific level name. When I mean the general case, I try to use interaction. I'm not sure that that is the term we actually want to use, but I think we should pull off of collaboration now & thus only use it when we are explicitly meaning the top-level.
-
-bq. @arlobelshee: An exception exists, of course, for when we are specifically attempting to co-mingle the issue. For example, I still want to use the word Collaboration in the model's name. That will help people who are not yet thinking about distinctions orient on the whole.
-
 This model is an attempt to help people understand the scopes in which they interact and the degree to which they collaborate in each scope.
 
-There are three different scopes for interaction:
+There are three different scopes for interaction. Two of them are currently addressed by this model. We are still gathering data and insights about the third.
 
 # *In team:* Within my cross-functional team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
 # *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
-# *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
+# (Future) *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
 
-Within a team, we use the same 5-level scale:
+In-team interaction is measured on a 5-level scale:
 
 # *Competition:* Each person has an individual objective. Each person places his goals ahead of those of others.
 # *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
@@ -18,18 +14,7 @@ Within a team, we use the same 5-level scale:
 # *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
 # *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
 
-Partner teams use the same scale to describe their relationship. However the focus is on the interactions between the teams rather than between the individuals within the teams.
-
-Working out loud uses a different scale:
-
-bq. @arlobelshee: This is off the top of my head. It would be better to go grab info from the working out loud movement. If nothing else, that will help us be more specific and talk about things beyond just communications media / style.
-
-# *Secrecy:* The work is intentionally performed in secret. No one else in the company should know about it. The team takes active effort to prevent information from leaking to the rest of the company.
-# *Obscurity:* The team makes no effort to share information except with existing partners. Communications media are chosen to make things work well for the team and its partners; no effort is made to find or onboard future partners. Work product is stored in locked down locations; it would be difficult to share with people not on the team.
-# *Upon request:* The team generally only pays attention to itself and its partners in communications. However, it does advertise its existence to the rest of the company and provide some way for others to ask for information. The team intentionally collects and maintains some communications (e.g. formal documentation) to provide when asked. The team has and uses a collaboration system (SharePoint, Jive, company source control, etc) to store at least some of its work. The team can publish other work to that location upon request.
-# *Participatory:* The team still performs its own work as per Upon Request. However, it is now participating in the workstreams of other teams that are at higher levels. Team members observe Visible teams, participate in their discussions, like/+1 their ideas, and comment on or even contribute to their work products. The team views this interaction with other teams is part of their job. It also uses these interactions to find teams with which to make a more formal interaction relationship.
-# *Visible:* The team stores all of its work in discoverable locations. Without their awareness, anyone in their company or community can look at any of their work products at any time. The team holds discussions using communications media that are public and discoverable. It encourages lurkers to follow internal discussions. It chooses media that put potential recipients in charge of deciding what they wish to hear, rather than requiring the sender to pick the recipients. It also creates summaries & getting started info. This is used both to ramp up new team members and to help non-members orient and quickly join the work stream.
-
+Cross-team relationships use the same scale to describe their relationship. However the focus is on the interactions between the teams rather than between the individuals within the teams.
 The rest of this model details each level. It indicates the common patterns we have observed in teams at each level.
 
 bq. @arlobelshee The rest of this is too dry. We need some evocative examples. Also the Actions sections belong in special purpose recipes - they are techniquest to move from one level to another. Not sure, but skills may be the same.
