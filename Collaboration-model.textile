@@ -165,72 +165,24 @@ h3. Blockers
 * Lack of alignment on priority of shared work.
 * Lack of (or delays in) access to information from partner teams.
 
-h1. Interacting with the rest of your communities
-
-h2. Obscurity
-
-h2. Upon Request
-
-h2. Participatory
-
-h2. Visible
-
 ----
 
-bq. @arlobelshee Remove this. Put into a recipe.
+h1. How to use the model
 
-h2. How to use the model
+The model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction.
 
-The model is used slightly differently at each scope. It is intended to be used in a distributed fashion. Each team applies it individually to improve itself. Each pair of interacting teams apply it to define and improve their mode of interaction. Each team also applies it individually to improve its ability to work out loud.
+You are going to focus on improving your team's fluency at its target proficiency level. See [[road to collaboration | GPR-Road to collaboration]] for the overall approach.
 
-Each of the three scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages describe one context each:
+Each of the scopes describe fundamentally different contexts for interaction. As such, they are each improved differently. Detail pages each list recipes for one context:
 
 # [[Improve my team | GPR-Improve my team]] (aka "Get your own nest in order")
 # [[Improve partner relations | GPR-Improve partner relations]] (aka "Make friends")
-# [[Working out loud | GPR-Working out loud]] (aka "Influence people")
 
 These pages identify new behaviors you will need to express, practices you can do to make the behaviors easier, skills you will need to learn and a number of other traits. Most importantly, they also list blockers for each level. These are things which, if they are true about the team / system / company in which you find yourself, will prevent interacting at that level. Blockers must be addressed if the team is to progress.
 
-In general, we recommend that a team sequence its improvements into three phases, mapping to the three contexts listed above. You will likely find that your improvement actions fall into one of two camps:
+You will likely find that your improvement actions fall into one of two camps:
 
 # Decrease the level of collaboration required between teams to deliver customer value.
 # Help a team become fluent at a level of collaboration to which it is currently aspiring.
 
 You rarely need to help a team aspire to a higher level of collaboration. Humans tend to do this naturally. They will regularly aspire to a couple levels above what is safe in their environment.
-
-----
-
-bq. @arlobelshee Integrate these notes into the 15 levels.
-
-h2. Patterns (dump of notes)
-
-h3. Coordination
-
-Common patterns
-- Project managers
-- Communication through proxy
-- Planning through proxy
-- Defined areas of responsibility
-- Up-front planning needed
-- Milestones, deadlines
-
-h3. Cooperation
-
-Common patterns
-- Defined roles
-- Focus on resource efficiency
-
-Exercises
-- Market of skills / team chartering
-- Understanding of everyone's goal
-
-h3. Collaboration
-
-Common patterns
-- First team
-- Focus on team effectiveness
-- Low WIP limits possible - one priority for the team
-
-Exercises
-- Definition of team
-- Shared goal, vision
