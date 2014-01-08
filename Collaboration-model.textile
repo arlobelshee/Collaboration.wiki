@@ -4,7 +4,7 @@ There are three different scopes for interaction. Two of them are currently addr
 
 # *In team:* Within my cross-functional team. Between individual humans who are working on the same piece of work. Typically up to 15 people, and includes all roles needed to deliver product.
 # *Cross-team:* Between two different work teams. These may be nearby teams, reporting to the same manager and delivering work into the same product, they may be teams from different ends of the company, or anything in between.
-# (Future) *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
+# ([[Future|Model Extensions]]) *Working out loud:* Between my team and whoever may be interested. This applies to those teams with whom I do not yet know I am interacting.
 
 In-team interaction is measured on a 5-level scale:
 
