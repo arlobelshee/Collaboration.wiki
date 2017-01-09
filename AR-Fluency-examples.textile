@@ -61,7 +61,7 @@ By reducing requirements, what level would you like your relationship to require
 
 What is the next requirement to remove? ___________________________________
 
-Assuming the current level of fluency is below the desired level of interaction for this relationship, what is the next target level? ___________________________________
+If the current level of fluency is below the desired level of interaction for this relationship, what is the next target level? ___________________________________
 
 ----
 
