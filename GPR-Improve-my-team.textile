@@ -14,7 +14,8 @@ Designated leaders start with all responsibilities that are not part of actually
 * Task breakdown - shared with cooperation
 * Team process - shared with collaboration
 * Culture - shared with high collaboration
-* HR / reviews - remain manager’s responsibility
-* Feedback - shared with cooperation
+* Firing - remain manager’s responsibility
+* Reviews / Pay - choose: shared with cooperation or remain manager’s responsibility
+* Feedback / Improvement - shared with cooperation
 * Addressing interpersonal issues - mostly shared with collaboration
 * Hold the product vision - shared with cooperation
