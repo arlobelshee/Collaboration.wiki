@@ -9,12 +9,13 @@ There are three different scopes for interaction. Two of them are currently addr
 In-team interaction is measured on a 5-level scale:
 
 # *Competition:* Each person has an individual objective. Each person places his goals ahead of those of others.
-# *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually.
-# *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. 
-# *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role.
+# *Conglomeration:* Each person has an individual objective. These objectives are aligned such that they are parts of a larger goal, but the goals are independent. The work is executed individually. It is possible for some people to succeed and others to fail.
+# *Coordination:* Each person has an individual objective. Those objectives interact. The teams coordinate their efforts to ensure all objectives are met. The work is executed individually. People have specific roles and work products move from role to role. It is possible (and routine) to ascribe any group-level failure to individual failure.
+# *Cooperation:* Each person has an individual objective. Each person is aware of the people with related objectives and what those objective are. The work is mostly done individually, with people actively doing support work to help each other. People have specific roles and work products move from role to role. The team succeeds or fails together.
 # *Collaboration:* All people share the same objective, or have objectives that cannot be met without meeting the others. The work is done simultaneously by multiple people with regular and informal trade-offs between people. People have individual talents and each bring their talents to bear on multiple parts of the work. No single part of the work can be associated with any one person.
 
 Cross-team relationships use the same scale to describe their relationship. However the focus is on the interactions between the teams rather than between the individuals within the teams.
+
 The rest of this model details each level. It indicates the common patterns we have observed in teams at each level.
 
 bq. @arlobelshee The rest of this is too dry. We need some evocative examples. Also the Actions sections belong in special purpose recipes - they are techniquest to move from one level to another. Not sure, but skills may be the same.
